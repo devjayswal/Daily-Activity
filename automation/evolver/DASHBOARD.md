@@ -1,15 +1,15 @@
 # Evolver Dashboard
 
-Last run: 2026-11-29 15:18:30 UTC
-Files changed this run: 3
-Skew: 2 -> 3
-Entropy: 4.289 -> 4.261
+Last run: 2026-11-29 21:30:45 UTC
+Files changed this run: 1
+Skew: 3 -> 3
+Entropy: 4.261 -> 4.269
 
 ## State Distribution
 
 | State | Label | Before | After |
 |---|---|---:|---:|
-| 0 | seed | 4 | 3 |
+| 0 | seed | 3 | 3 |
 | 1 | draft | 4 | 4 |
 | 2 | shape | 3 | 3 |
 | 3 | pulse | 2 | 2 |
@@ -21,14 +21,14 @@ Entropy: 4.289 -> 4.261
 | 9 | burst | 3 | 3 |
 | 10 | guard | 3 | 3 |
 | 11 | orbit | 3 | 3 |
-| 12 | sync | 3 | 2 |
-| 13 | weave | 4 | 5 |
+| 12 | sync | 2 | 2 |
+| 13 | weave | 5 | 5 |
 | 14 | drift | 3 | 3 |
-| 15 | anchor | 3 | 2 |
-| 16 | glide | 4 | 5 |
+| 15 | anchor | 2 | 2 |
+| 16 | glide | 5 | 5 |
 | 17 | spark | 2 | 2 |
-| 18 | lattice | 2 | 2 |
-| 19 | zenith | 3 | 4 |
+| 18 | lattice | 2 | 3 |
+| 19 | zenith | 4 | 3 |
 
 ## App Distribution
 
@@ -58,12 +58,11 @@ Entropy: 4.289 -> 4.261
 
 ## This Run Changes
 
-- `apps/payments/tasks.py`: 0 -> 19 (seed -> zenith, score=4.186)
-- `apps/analytics/models.py`: 15 -> 16 (anchor -> glide, score=1.827)
-- `apps/accounts/models.py`: 12 -> 13 (sync -> weave, score=4.097)
+- `apps/notifications/selectors.py`: 19 -> 18 (zenith -> lattice, score=4.290)
 
 ## Recent History
 
+- 2026-11-29 21:30:45 UTC: changed=1, drift=3
 - 2026-11-29 15:18:30 UTC: changed=3, drift=3
 - 2026-11-29 11:00:07 UTC: changed=3, drift=2
 - 2026-11-29 02:56:53 UTC: changed=3, drift=2
@@ -73,4 +72,3 @@ Entropy: 4.289 -> 4.261
 - 2026-11-27 16:32:48 UTC: changed=3, drift=2
 - 2026-11-27 11:22:58 UTC: changed=1, drift=3
 - 2026-11-26 16:44:20 UTC: changed=2, drift=3
-- 2026-11-26 11:29:51 UTC: changed=3, drift=2
