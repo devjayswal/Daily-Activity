@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-07-15 22:57:01 UTC",
-    "filesChanged": 1,
-    "driftAfter": 6,
-    "entropyAfter": 3.9673,
-    "changes": [
-      {
-        "path": "apps/billing/models.py",
-        "from": 14,
-        "to": 13,
-        "fromLabel": "drift",
-        "toLabel": "weave",
-        "score": 2.0637448188660357
-      }
-    ]
-  },
-  {
     "timestamp": "2026-07-16 08:21:26 UTC",
     "filesChanged": 1,
     "driftAfter": 6,
@@ -8140,6 +8124,22 @@
         "fromLabel": "zenith",
         "toLabel": "lattice",
         "score": 4.289880040326844
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-11-30 03:08:06 UTC",
+    "filesChanged": 1,
+    "driftAfter": 4,
+    "entropyAfter": 4.2482,
+    "changes": [
+      {
+        "path": "apps/payments/services.py",
+        "from": 3,
+        "to": 4,
+        "fromLabel": "pulse",
+        "toLabel": "prune",
+        "score": -0.4275713608162066
       }
     ]
   }

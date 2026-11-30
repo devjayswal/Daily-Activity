@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-11-29 21:30:45 UTC
+Last run: 2026-11-30 03:08:06 UTC
 Files changed this run: 1
-Skew: 3 -> 3
-Entropy: 4.261 -> 4.269
+Skew: 3 -> 4
+Entropy: 4.269 -> 4.248
 
 ## State Distribution
 
@@ -12,8 +12,8 @@ Entropy: 4.261 -> 4.269
 | 0 | seed | 3 | 3 |
 | 1 | draft | 4 | 4 |
 | 2 | shape | 3 | 3 |
-| 3 | pulse | 2 | 2 |
-| 4 | prune | 3 | 3 |
+| 3 | pulse | 2 | 1 |
+| 4 | prune | 3 | 4 |
 | 5 | fuse | 3 | 3 |
 | 6 | trace | 2 | 2 |
 | 7 | tilt | 3 | 3 |
@@ -27,8 +27,8 @@ Entropy: 4.261 -> 4.269
 | 15 | anchor | 2 | 2 |
 | 16 | glide | 5 | 5 |
 | 17 | spark | 2 | 2 |
-| 18 | lattice | 2 | 3 |
-| 19 | zenith | 4 | 3 |
+| 18 | lattice | 3 | 3 |
+| 19 | zenith | 3 | 3 |
 
 ## App Distribution
 
@@ -58,10 +58,11 @@ Entropy: 4.261 -> 4.269
 
 ## This Run Changes
 
-- `apps/notifications/selectors.py`: 19 -> 18 (zenith -> lattice, score=4.290)
+- `apps/payments/services.py`: 3 -> 4 (pulse -> prune, score=-0.428)
 
 ## Recent History
 
+- 2026-11-30 03:08:06 UTC: changed=1, drift=4
 - 2026-11-29 21:30:45 UTC: changed=1, drift=3
 - 2026-11-29 15:18:30 UTC: changed=3, drift=3
 - 2026-11-29 11:00:07 UTC: changed=3, drift=2
@@ -71,4 +72,3 @@ Entropy: 4.261 -> 4.269
 - 2026-11-27 22:34:58 UTC: changed=1, drift=3
 - 2026-11-27 16:32:48 UTC: changed=3, drift=2
 - 2026-11-27 11:22:58 UTC: changed=1, drift=3
-- 2026-11-26 16:44:20 UTC: changed=2, drift=3
