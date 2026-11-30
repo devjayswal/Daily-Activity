@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-11-30 03:08:06 UTC
+Last run: 2026-11-30 12:14:22 UTC
 Files changed this run: 1
-Skew: 3 -> 4
-Entropy: 4.269 -> 4.248
+Skew: 4 -> 3
+Entropy: 4.248 -> 4.269
 
 ## State Distribution
 
@@ -12,8 +12,8 @@ Entropy: 4.269 -> 4.248
 | 0 | seed | 3 | 3 |
 | 1 | draft | 4 | 4 |
 | 2 | shape | 3 | 3 |
-| 3 | pulse | 2 | 1 |
-| 4 | prune | 3 | 4 |
+| 3 | pulse | 1 | 2 |
+| 4 | prune | 4 | 3 |
 | 5 | fuse | 3 | 3 |
 | 6 | trace | 2 | 2 |
 | 7 | tilt | 3 | 3 |
@@ -58,10 +58,11 @@ Entropy: 4.269 -> 4.248
 
 ## This Run Changes
 
-- `apps/payments/services.py`: 3 -> 4 (pulse -> prune, score=-0.428)
+- `apps/orders/validators.py`: 4 -> 3 (prune -> pulse, score=6.641)
 
 ## Recent History
 
+- 2026-11-30 12:14:22 UTC: changed=1, drift=3
 - 2026-11-30 03:08:06 UTC: changed=1, drift=4
 - 2026-11-29 21:30:45 UTC: changed=1, drift=3
 - 2026-11-29 15:18:30 UTC: changed=3, drift=3
@@ -71,4 +72,3 @@ Entropy: 4.269 -> 4.248
 - 2026-11-28 03:58:44 UTC: changed=3, drift=3
 - 2026-11-27 22:34:58 UTC: changed=1, drift=3
 - 2026-11-27 16:32:48 UTC: changed=3, drift=2
-- 2026-11-27 11:22:58 UTC: changed=1, drift=3
