@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-07-16 22:51:30 UTC",
-    "filesChanged": 2,
-    "driftAfter": 6,
-    "entropyAfter": 3.9941,
-    "changes": [
-      {
-        "path": "apps/notifications/models.py",
-        "from": 15,
-        "to": 16,
-        "fromLabel": "anchor",
-        "toLabel": "glide",
-        "score": 4.684317293703787
-      },
-      {
-        "path": "apps/payments/tasks.py",
-        "from": 5,
-        "to": 4,
-        "fromLabel": "fuse",
-        "toLabel": "prune",
-        "score": 4.639770969965995
-      }
-    ]
-  },
-  {
     "timestamp": "2026-07-17 08:13:42 UTC",
     "filesChanged": 1,
     "driftAfter": 6,
@@ -8140,6 +8116,38 @@
         "fromLabel": "prune",
         "toLabel": "pulse",
         "score": 6.640555885380871
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-01 04:24:44 UTC",
+    "filesChanged": 3,
+    "driftAfter": 3,
+    "entropyAfter": 4.2832,
+    "changes": [
+      {
+        "path": "apps/billing/models.py",
+        "from": 13,
+        "to": 12,
+        "fromLabel": "weave",
+        "toLabel": "sync",
+        "score": 4.167121372312712
+      },
+      {
+        "path": "apps/inventory/views.py",
+        "from": 11,
+        "to": 12,
+        "fromLabel": "orbit",
+        "toLabel": "sync",
+        "score": 4.2043897216063835
+      },
+      {
+        "path": "apps/orders/models.py",
+        "from": 12,
+        "to": 11,
+        "fromLabel": "sync",
+        "toLabel": "orbit",
+        "score": 4.443816168260124
       }
     ]
   }
