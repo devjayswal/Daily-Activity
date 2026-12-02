@@ -1,5 +1,5 @@
 {
-  "tick": 681,
+  "tick": 682,
   "fileTouches": {
     "apps/accounts/views.py": 667,
     "apps/orders/selectors.py": 666,
@@ -12,10 +12,10 @@
     "apps/analytics/validators.py": 668,
     "apps/analytics/services.py": 664,
     "apps/billing/validators.py": 675,
-    "apps/reporting/selectors.py": 655,
+    "apps/reporting/selectors.py": 682,
     "apps/inventory/models.py": 663,
     "apps/catalog/selectors.py": 657,
-    "apps/accounts/selectors.py": 654,
+    "apps/accounts/selectors.py": 682,
     "apps/support/services.py": 676,
     "apps/payments/models.py": 666,
     "apps/payments/selectors.py": 675,
@@ -35,7 +35,7 @@
     "apps/reporting/validators.py": 656,
     "apps/payments/views.py": 662,
     "apps/inventory/tasks.py": 663,
-    "apps/notifications/models.py": 653,
+    "apps/notifications/models.py": 682,
     "apps/reporting/services.py": 664,
     "apps/reporting/models.py": 672,
     "apps/inventory/views.py": 681,
