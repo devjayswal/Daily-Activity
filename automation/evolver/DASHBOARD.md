@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-12-03 00:56:28 UTC
-Files changed this run: 1
-Skew: 4 -> 4
-Entropy: 4.254 -> 4.262
+Last run: 2026-12-03 21:18:53 UTC
+Files changed this run: 2
+Skew: 4 -> 3
+Entropy: 4.262 -> 4.275
 
 ## State Distribution
 
@@ -11,10 +11,10 @@ Entropy: 4.254 -> 4.262
 |---|---|---:|---:|
 | 0 | seed | 3 | 3 |
 | 1 | draft | 3 | 3 |
-| 2 | shape | 4 | 3 |
-| 3 | pulse | 2 | 3 |
-| 4 | prune | 3 | 3 |
-| 5 | fuse | 3 | 3 |
+| 2 | shape | 3 | 3 |
+| 3 | pulse | 3 | 3 |
+| 4 | prune | 3 | 2 |
+| 5 | fuse | 3 | 4 |
 | 6 | trace | 3 | 3 |
 | 7 | tilt | 2 | 2 |
 | 8 | merge | 3 | 3 |
@@ -26,8 +26,8 @@ Entropy: 4.254 -> 4.262
 | 14 | drift | 2 | 2 |
 | 15 | anchor | 3 | 3 |
 | 16 | glide | 5 | 5 |
-| 17 | spark | 1 | 1 |
-| 18 | lattice | 4 | 4 |
+| 17 | spark | 1 | 2 |
+| 18 | lattice | 4 | 3 |
 | 19 | zenith | 3 | 3 |
 
 ## App Distribution
@@ -51,17 +51,19 @@ Entropy: 4.254 -> 4.262
 |---|---|---:|
 | models | weave (13) | 2 |
 | selectors | guard (10) | 2 |
-| services | lattice (18) | 3 |
+| services | lattice (18) | 2 |
 | tasks | weave (13) | 2 |
 | validators | pulse (3) | 2 |
 | views | seed (0) | 2 |
 
 ## This Run Changes
 
-- `apps/reporting/validators.py`: 2 -> 3 (shape -> pulse, score=4.424)
+- `apps/billing/views.py`: 4 -> 5 (prune -> fuse, score=4.248)
+- `apps/catalog/services.py`: 18 -> 17 (lattice -> spark, score=6.344)
 
 ## Recent History
 
+- 2026-12-03 21:18:53 UTC: changed=2, drift=3
 - 2026-12-03 00:56:28 UTC: changed=1, drift=4
 - 2026-12-02 12:19:09 UTC: changed=2, drift=4
 - 2026-12-02 01:28:41 UTC: changed=3, drift=3
@@ -71,4 +73,3 @@ Entropy: 4.254 -> 4.262
 - 2026-11-29 21:30:45 UTC: changed=1, drift=3
 - 2026-11-29 15:18:30 UTC: changed=3, drift=3
 - 2026-11-29 11:00:07 UTC: changed=3, drift=2
-- 2026-11-29 02:56:53 UTC: changed=3, drift=2
