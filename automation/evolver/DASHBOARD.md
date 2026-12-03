@@ -1,18 +1,18 @@
 # Evolver Dashboard
 
-Last run: 2026-12-02 12:19:09 UTC
-Files changed this run: 2
-Skew: 3 -> 4
-Entropy: 4.275 -> 4.254
+Last run: 2026-12-03 00:56:28 UTC
+Files changed this run: 1
+Skew: 4 -> 4
+Entropy: 4.254 -> 4.262
 
 ## State Distribution
 
 | State | Label | Before | After |
 |---|---|---:|---:|
 | 0 | seed | 3 | 3 |
-| 1 | draft | 4 | 3 |
-| 2 | shape | 3 | 4 |
-| 3 | pulse | 2 | 2 |
+| 1 | draft | 3 | 3 |
+| 2 | shape | 4 | 3 |
+| 3 | pulse | 2 | 3 |
 | 4 | prune | 3 | 3 |
 | 5 | fuse | 3 | 3 |
 | 6 | trace | 3 | 3 |
@@ -26,8 +26,8 @@ Entropy: 4.275 -> 4.254
 | 14 | drift | 2 | 2 |
 | 15 | anchor | 3 | 3 |
 | 16 | glide | 5 | 5 |
-| 17 | spark | 2 | 1 |
-| 18 | lattice | 3 | 4 |
+| 17 | spark | 1 | 1 |
+| 18 | lattice | 4 | 4 |
 | 19 | zenith | 3 | 3 |
 
 ## App Distribution
@@ -53,16 +53,16 @@ Entropy: 4.275 -> 4.254
 | selectors | guard (10) | 2 |
 | services | lattice (18) | 3 |
 | tasks | weave (13) | 2 |
-| validators | shape (2) | 2 |
+| validators | pulse (3) | 2 |
 | views | seed (0) | 2 |
 
 ## This Run Changes
 
-- `apps/notifications/services.py`: 17 -> 18 (spark -> lattice, score=-0.512)
-- `apps/analytics/views.py`: 1 -> 2 (draft -> shape, score=4.294)
+- `apps/reporting/validators.py`: 2 -> 3 (shape -> pulse, score=4.424)
 
 ## Recent History
 
+- 2026-12-03 00:56:28 UTC: changed=1, drift=4
 - 2026-12-02 12:19:09 UTC: changed=2, drift=4
 - 2026-12-02 01:28:41 UTC: changed=3, drift=3
 - 2026-12-01 04:24:44 UTC: changed=3, drift=3
@@ -72,4 +72,3 @@ Entropy: 4.275 -> 4.254
 - 2026-11-29 15:18:30 UTC: changed=3, drift=3
 - 2026-11-29 11:00:07 UTC: changed=3, drift=2
 - 2026-11-29 02:56:53 UTC: changed=3, drift=2
-- 2026-11-28 10:48:16 UTC: changed=1, drift=3

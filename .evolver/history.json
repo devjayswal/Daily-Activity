@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-07-18 05:17:46 UTC",
-    "filesChanged": 1,
-    "driftAfter": 7,
-    "entropyAfter": 3.9584,
-    "changes": [
-      {
-        "path": "apps/analytics/selectors.py",
-        "from": 2,
-        "to": 1,
-        "fromLabel": "shape",
-        "toLabel": "draft",
-        "score": 4.973425617535465
-      }
-    ]
-  },
-  {
     "timestamp": "2026-07-19 05:53:34 UTC",
     "filesChanged": 2,
     "driftAfter": 7,
@@ -8164,6 +8148,22 @@
         "fromLabel": "draft",
         "toLabel": "shape",
         "score": 4.293886340717328
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-03 00:56:28 UTC",
+    "filesChanged": 1,
+    "driftAfter": 4,
+    "entropyAfter": 4.2624,
+    "changes": [
+      {
+        "path": "apps/reporting/validators.py",
+        "from": 2,
+        "to": 3,
+        "fromLabel": "shape",
+        "toLabel": "pulse",
+        "score": 4.4241471400099135
       }
     ]
   }
