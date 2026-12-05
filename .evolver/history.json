@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-07-20 15:56:15 UTC",
-    "filesChanged": 1,
-    "driftAfter": 7,
-    "entropyAfter": 3.9502,
-    "changes": [
-      {
-        "path": "apps/reporting/views.py",
-        "from": 5,
-        "to": 4,
-        "fromLabel": "fuse",
-        "toLabel": "prune",
-        "score": 4.537983592348739
-      }
-    ]
-  },
-  {
     "timestamp": "2026-07-20 23:04:09 UTC",
     "filesChanged": 1,
     "driftAfter": 7,
@@ -8172,6 +8156,38 @@
         "fromLabel": "anchor",
         "toLabel": "drift",
         "score": 6.733233579630759
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-05 21:45:01 UTC",
+    "filesChanged": 3,
+    "driftAfter": 3,
+    "entropyAfter": 4.2913,
+    "changes": [
+      {
+        "path": "apps/billing/tasks.py",
+        "from": 8,
+        "to": 7,
+        "fromLabel": "merge",
+        "toLabel": "tilt",
+        "score": 4.691148065695561
+      },
+      {
+        "path": "apps/reporting/tasks.py",
+        "from": 5,
+        "to": 4,
+        "fromLabel": "fuse",
+        "toLabel": "prune",
+        "score": 4.35510105589152
+      },
+      {
+        "path": "apps/inventory/selectors.py",
+        "from": 15,
+        "to": 14,
+        "fromLabel": "anchor",
+        "toLabel": "drift",
+        "score": 4.5738519838977885
       }
     ]
   }
