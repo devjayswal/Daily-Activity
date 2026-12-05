@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-12-04 21:59:04 UTC
-Files changed this run: 3
-Skew: 3 -> 4
-Entropy: 4.267 -> 4.240
+Last run: 2026-12-05 03:31:19 UTC
+Files changed this run: 1
+Skew: 4 -> 3
+Entropy: 4.240 -> 4.267
 
 ## State Distribution
 
@@ -22,10 +22,10 @@ Entropy: 4.267 -> 4.240
 | 10 | guard | 3 | 3 |
 | 11 | orbit | 2 | 2 |
 | 12 | sync | 4 | 4 |
-| 13 | weave | 4 | 5 |
-| 14 | drift | 2 | 1 |
-| 15 | anchor | 3 | 5 |
-| 16 | glide | 5 | 3 |
+| 13 | weave | 5 | 5 |
+| 14 | drift | 1 | 2 |
+| 15 | anchor | 5 | 4 |
+| 16 | glide | 3 | 3 |
 | 17 | spark | 2 | 2 |
 | 18 | lattice | 3 | 3 |
 | 19 | zenith | 3 | 3 |
@@ -43,7 +43,7 @@ Entropy: 4.267 -> 4.240
 | orders | orbit (11) | 1 |
 | payments | zenith (19) | 2 |
 | reporting | glide (16) | 1 |
-| support | weave (13) | 1 |
+| support | drift (14) | 2 |
 
 ## Role Distribution
 
@@ -58,12 +58,11 @@ Entropy: 4.267 -> 4.240
 
 ## This Run Changes
 
-- `apps/payments/views.py`: 16 -> 15 (glide -> anchor, score=6.305)
-- `apps/accounts/services.py`: 16 -> 15 (glide -> anchor, score=1.808)
-- `apps/orders/tasks.py`: 14 -> 13 (drift -> weave, score=-0.244)
+- `apps/support/selectors.py`: 15 -> 14 (anchor -> drift, score=6.733)
 
 ## Recent History
 
+- 2026-12-05 03:31:19 UTC: changed=1, drift=3
 - 2026-12-04 21:59:04 UTC: changed=3, drift=4
 - 2026-12-04 03:45:11 UTC: changed=1, drift=3
 - 2026-12-03 21:18:53 UTC: changed=2, drift=3
@@ -73,4 +72,3 @@ Entropy: 4.267 -> 4.240
 - 2026-12-01 04:24:44 UTC: changed=3, drift=3
 - 2026-11-30 12:14:22 UTC: changed=1, drift=3
 - 2026-11-30 03:08:06 UTC: changed=1, drift=4
-- 2026-11-29 21:30:45 UTC: changed=1, drift=3
