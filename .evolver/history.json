@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-07-21 15:31:56 UTC",
-    "filesChanged": 2,
-    "driftAfter": 7,
-    "entropyAfter": 3.9791,
-    "changes": [
-      {
-        "path": "apps/payments/models.py",
-        "from": 0,
-        "to": 1,
-        "fromLabel": "seed",
-        "toLabel": "draft",
-        "score": 4.680425798551516
-      },
-      {
-        "path": "apps/reporting/tasks.py",
-        "from": 2,
-        "to": 3,
-        "fromLabel": "shape",
-        "toLabel": "pulse",
-        "score": 4.728099578709772
-      }
-    ]
-  },
-  {
     "timestamp": "2026-07-22 05:48:10 UTC",
     "filesChanged": 1,
     "driftAfter": 7,
@@ -8220,6 +8196,38 @@
         "fromLabel": "seed",
         "toLabel": "draft",
         "score": 2.9744753435842894
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-06 21:44:05 UTC",
+    "filesChanged": 3,
+    "driftAfter": 3,
+    "entropyAfter": 4.2832,
+    "changes": [
+      {
+        "path": "apps/analytics/selectors.py",
+        "from": 1,
+        "to": 2,
+        "fromLabel": "draft",
+        "toLabel": "shape",
+        "score": 4.750413938965819
+      },
+      {
+        "path": "apps/reporting/services.py",
+        "from": 18,
+        "to": 17,
+        "fromLabel": "lattice",
+        "toLabel": "spark",
+        "score": 4.636092654067593
+      },
+      {
+        "path": "apps/inventory/validators.py",
+        "from": 12,
+        "to": 11,
+        "fromLabel": "sync",
+        "toLabel": "orbit",
+        "score": 4.097014760438927
       }
     ]
   }
