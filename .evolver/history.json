@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-07-21 05:35:58 UTC",
-    "filesChanged": 1,
-    "driftAfter": 7,
-    "entropyAfter": 3.971,
-    "changes": [
-      {
-        "path": "apps/inventory/models.py",
-        "from": 6,
-        "to": 5,
-        "fromLabel": "trace",
-        "toLabel": "fuse",
-        "score": 4.58374799476228
-      }
-    ]
-  },
-  {
     "timestamp": "2026-07-21 08:38:32 UTC",
     "filesChanged": 1,
     "driftAfter": 7,
@@ -8196,6 +8180,30 @@
         "fromLabel": "seed",
         "toLabel": "zenith",
         "score": 4.375848552023134
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-06 10:47:07 UTC",
+    "filesChanged": 2,
+    "driftAfter": 3,
+    "entropyAfter": 4.2832,
+    "changes": [
+      {
+        "path": "apps/inventory/tasks.py",
+        "from": 16,
+        "to": 17,
+        "fromLabel": "glide",
+        "toLabel": "spark",
+        "score": 4.559904472011067
+      },
+      {
+        "path": "apps/inventory/models.py",
+        "from": 1,
+        "to": 0,
+        "fromLabel": "draft",
+        "toLabel": "seed",
+        "score": 2.9248269792917725
       }
     ]
   }
