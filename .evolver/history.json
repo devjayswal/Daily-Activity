@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-07-20 23:04:09 UTC",
-    "filesChanged": 1,
-    "driftAfter": 7,
-    "entropyAfter": 3.971,
-    "changes": [
-      {
-        "path": "apps/payments/views.py",
-        "from": 17,
-        "to": 16,
-        "fromLabel": "spark",
-        "toLabel": "glide",
-        "score": 4.879515253174307
-      }
-    ]
-  },
-  {
     "timestamp": "2026-07-21 05:35:58 UTC",
     "filesChanged": 1,
     "driftAfter": 7,
@@ -8188,6 +8172,30 @@
         "fromLabel": "anchor",
         "toLabel": "drift",
         "score": 4.5738519838977885
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-06 02:59:39 UTC",
+    "filesChanged": 2,
+    "driftAfter": 3,
+    "entropyAfter": 4.2913,
+    "changes": [
+      {
+        "path": "apps/payments/validators.py",
+        "from": 19,
+        "to": 0,
+        "fromLabel": "zenith",
+        "toLabel": "seed",
+        "score": 4.4627818108248976
+      },
+      {
+        "path": "apps/orders/views.py",
+        "from": 0,
+        "to": 19,
+        "fromLabel": "seed",
+        "toLabel": "zenith",
+        "score": 4.375848552023134
       }
     ]
   }
