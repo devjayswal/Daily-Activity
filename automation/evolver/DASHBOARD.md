@@ -1,6 +1,6 @@
 # Evolver Dashboard
 
-Last run: 2026-12-07 12:16:23 UTC
+Last run: 2026-12-07 18:54:00 UTC
 Files changed this run: 1
 Skew: 2 -> 2
 Entropy: 4.281 -> 4.281
@@ -9,16 +9,16 @@ Entropy: 4.281 -> 4.281
 
 | State | Label | Before | After |
 |---|---|---:|---:|
-| 0 | seed | 2 | 2 |
-| 1 | draft | 3 | 3 |
+| 0 | seed | 2 | 3 |
+| 1 | draft | 3 | 2 |
 | 2 | shape | 4 | 4 |
 | 3 | pulse | 4 | 4 |
 | 4 | prune | 2 | 2 |
 | 5 | fuse | 3 | 3 |
 | 6 | trace | 3 | 3 |
 | 7 | tilt | 3 | 3 |
-| 8 | merge | 2 | 3 |
-| 9 | burst | 3 | 2 |
+| 8 | merge | 3 | 3 |
+| 9 | burst | 2 | 2 |
 | 10 | guard | 3 | 3 |
 | 11 | orbit | 3 | 3 |
 | 12 | sync | 3 | 3 |
@@ -41,7 +41,7 @@ Entropy: 4.281 -> 4.281
 | inventory | seed (0) | 1 |
 | notifications | lattice (18) | 2 |
 | orders | orbit (11) | 1 |
-| payments | draft (1) | 1 |
+| payments | seed (0) | 2 |
 | reporting | glide (16) | 1 |
 | support | drift (14) | 3 |
 
@@ -58,10 +58,11 @@ Entropy: 4.281 -> 4.281
 
 ## This Run Changes
 
-- `apps/orders/selectors.py`: 9 -> 8 (burst -> merge, score=4.377)
+- `apps/payments/models.py`: 1 -> 0 (draft -> seed, score=4.678)
 
 ## Recent History
 
+- 2026-12-07 18:54:00 UTC: changed=1, drift=2
 - 2026-12-07 12:16:23 UTC: changed=1, drift=2
 - 2026-12-07 03:08:32 UTC: changed=2, drift=2
 - 2026-12-06 21:44:05 UTC: changed=3, drift=3
@@ -71,4 +72,3 @@ Entropy: 4.281 -> 4.281
 - 2026-12-05 21:45:01 UTC: changed=3, drift=3
 - 2026-12-05 03:31:19 UTC: changed=1, drift=3
 - 2026-12-04 21:59:04 UTC: changed=3, drift=4
-- 2026-12-04 03:45:11 UTC: changed=1, drift=3
