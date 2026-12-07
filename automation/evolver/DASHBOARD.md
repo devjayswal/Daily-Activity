@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-12-07 03:08:32 UTC
-Files changed this run: 2
-Skew: 3 -> 2
-Entropy: 4.283 -> 4.281
+Last run: 2026-12-07 12:16:23 UTC
+Files changed this run: 1
+Skew: 2 -> 2
+Entropy: 4.281 -> 4.281
 
 ## State Distribution
 
@@ -12,18 +12,18 @@ Entropy: 4.283 -> 4.281
 | 0 | seed | 2 | 2 |
 | 1 | draft | 3 | 3 |
 | 2 | shape | 4 | 4 |
-| 3 | pulse | 3 | 4 |
-| 4 | prune | 3 | 2 |
+| 3 | pulse | 4 | 4 |
+| 4 | prune | 2 | 2 |
 | 5 | fuse | 3 | 3 |
 | 6 | trace | 3 | 3 |
 | 7 | tilt | 3 | 3 |
-| 8 | merge | 2 | 2 |
-| 9 | burst | 3 | 3 |
+| 8 | merge | 2 | 3 |
+| 9 | burst | 3 | 2 |
 | 10 | guard | 3 | 3 |
 | 11 | orbit | 3 | 3 |
 | 12 | sync | 3 | 3 |
-| 13 | weave | 5 | 4 |
-| 14 | drift | 3 | 4 |
+| 13 | weave | 4 | 4 |
+| 14 | drift | 4 | 4 |
 | 15 | anchor | 3 | 3 |
 | 16 | glide | 2 | 2 |
 | 17 | spark | 4 | 4 |
@@ -58,11 +58,11 @@ Entropy: 4.283 -> 4.281
 
 ## This Run Changes
 
-- `apps/catalog/tasks.py`: 4 -> 3 (prune -> pulse, score=4.330)
-- `apps/support/models.py`: 13 -> 14 (weave -> drift, score=6.327)
+- `apps/orders/selectors.py`: 9 -> 8 (burst -> merge, score=4.377)
 
 ## Recent History
 
+- 2026-12-07 12:16:23 UTC: changed=1, drift=2
 - 2026-12-07 03:08:32 UTC: changed=2, drift=2
 - 2026-12-06 21:44:05 UTC: changed=3, drift=3
 - 2026-12-06 15:32:32 UTC: changed=3, drift=3
@@ -72,4 +72,3 @@ Entropy: 4.283 -> 4.281
 - 2026-12-05 03:31:19 UTC: changed=1, drift=3
 - 2026-12-04 21:59:04 UTC: changed=3, drift=4
 - 2026-12-04 03:45:11 UTC: changed=1, drift=3
-- 2026-12-03 21:18:53 UTC: changed=2, drift=3
