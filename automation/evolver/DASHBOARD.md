@@ -1,24 +1,24 @@
 # Evolver Dashboard
 
-Last run: 2026-12-08 03:22:20 UTC
-Files changed this run: 1
+Last run: 2026-12-08 07:25:05 UTC
+Files changed this run: 2
 Skew: 2 -> 2
-Entropy: 4.281 -> 4.273
+Entropy: 4.273 -> 4.273
 
 ## State Distribution
 
 | State | Label | Before | After |
 |---|---|---:|---:|
-| 0 | seed | 3 | 3 |
+| 0 | seed | 3 | 4 |
 | 1 | draft | 2 | 2 |
 | 2 | shape | 4 | 4 |
 | 3 | pulse | 4 | 4 |
 | 4 | prune | 2 | 2 |
 | 5 | fuse | 3 | 3 |
 | 6 | trace | 3 | 3 |
-| 7 | tilt | 3 | 2 |
-| 8 | merge | 3 | 4 |
-| 9 | burst | 2 | 2 |
+| 7 | tilt | 2 | 2 |
+| 8 | merge | 4 | 3 |
+| 9 | burst | 2 | 3 |
 | 10 | guard | 3 | 3 |
 | 11 | orbit | 3 | 3 |
 | 12 | sync | 3 | 3 |
@@ -28,7 +28,7 @@ Entropy: 4.281 -> 4.273
 | 16 | glide | 2 | 2 |
 | 17 | spark | 4 | 4 |
 | 18 | lattice | 2 | 2 |
-| 19 | zenith | 3 | 3 |
+| 19 | zenith | 3 | 2 |
 
 ## App Distribution
 
@@ -54,14 +54,16 @@ Entropy: 4.281 -> 4.273
 | services | spark (17) | 2 |
 | tasks | weave (13) | 3 |
 | validators | orbit (11) | 2 |
-| views | zenith (19) | 2 |
+| views | seed (0) | 1 |
 
 ## This Run Changes
 
-- `apps/notifications/views.py`: 7 -> 8 (tilt -> merge, score=4.439)
+- `apps/accounts/views.py`: 19 -> 0 (zenith -> seed, score=4.383)
+- `apps/analytics/validators.py`: 8 -> 9 (merge -> burst, score=4.574)
 
 ## Recent History
 
+- 2026-12-08 07:25:05 UTC: changed=2, drift=2
 - 2026-12-08 03:22:20 UTC: changed=1, drift=2
 - 2026-12-07 18:54:00 UTC: changed=1, drift=2
 - 2026-12-07 12:16:23 UTC: changed=1, drift=2
@@ -71,4 +73,3 @@ Entropy: 4.281 -> 4.273
 - 2026-12-06 10:47:07 UTC: changed=2, drift=3
 - 2026-12-06 02:59:39 UTC: changed=2, drift=3
 - 2026-12-05 21:45:01 UTC: changed=3, drift=3
-- 2026-12-05 03:31:19 UTC: changed=1, drift=3
