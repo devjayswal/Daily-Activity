@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-07-22 23:02:00 UTC",
-    "filesChanged": 1,
-    "driftAfter": 7,
-    "entropyAfter": 4.0376,
-    "changes": [
-      {
-        "path": "apps/reporting/services.py",
-        "from": 15,
-        "to": 14,
-        "fromLabel": "anchor",
-        "toLabel": "drift",
-        "score": 4.672105936828758
-      }
-    ]
-  },
-  {
     "timestamp": "2026-07-23 05:56:45 UTC",
     "filesChanged": 1,
     "driftAfter": 7,
@@ -8228,6 +8212,22 @@
         "fromLabel": "draft",
         "toLabel": "seed",
         "score": 4.678104045398831
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-08 03:22:20 UTC",
+    "filesChanged": 1,
+    "driftAfter": 2,
+    "entropyAfter": 4.2729,
+    "changes": [
+      {
+        "path": "apps/notifications/views.py",
+        "from": 7,
+        "to": 8,
+        "fromLabel": "tilt",
+        "toLabel": "merge",
+        "score": 4.439172394500888
       }
     ]
   }
