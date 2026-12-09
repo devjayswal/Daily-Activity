@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-12-09 06:28:24 UTC
+Last run: 2026-12-09 15:32:36 UTC
 Files changed this run: 1
 Skew: 2 -> 2
-Entropy: 4.265 -> 4.265
+Entropy: 4.265 -> 4.273
 
 ## State Distribution
 
@@ -13,14 +13,14 @@ Entropy: 4.265 -> 4.265
 | 1 | draft | 2 | 2 |
 | 2 | shape | 4 | 4 |
 | 3 | pulse | 4 | 4 |
-| 4 | prune | 2 | 3 |
-| 5 | fuse | 3 | 2 |
+| 4 | prune | 3 | 3 |
+| 5 | fuse | 2 | 2 |
 | 6 | trace | 3 | 3 |
 | 7 | tilt | 2 | 2 |
 | 8 | merge | 3 | 3 |
 | 9 | burst | 3 | 3 |
-| 10 | guard | 4 | 4 |
-| 11 | orbit | 2 | 2 |
+| 10 | guard | 4 | 3 |
+| 11 | orbit | 2 | 3 |
 | 12 | sync | 3 | 3 |
 | 13 | weave | 4 | 4 |
 | 14 | drift | 3 | 3 |
@@ -50,7 +50,7 @@ Entropy: 4.265 -> 4.265
 | Role | Dominant State | Count |
 |---|---|---:|
 | models | glide (16) | 2 |
-| selectors | guard (10) | 2 |
+| selectors | merge (8) | 2 |
 | services | spark (17) | 2 |
 | tasks | weave (13) | 3 |
 | validators | pulse (3) | 2 |
@@ -58,10 +58,11 @@ Entropy: 4.265 -> 4.265
 
 ## This Run Changes
 
-- `apps/notifications/validators.py`: 5 -> 4 (fuse -> prune, score=4.679)
+- `apps/billing/selectors.py`: 10 -> 11 (guard -> orbit, score=4.421)
 
 ## Recent History
 
+- 2026-12-09 15:32:36 UTC: changed=1, drift=2
 - 2026-12-09 06:28:24 UTC: changed=1, drift=2
 - 2026-12-08 13:39:26 UTC: changed=2, drift=2
 - 2026-12-08 07:25:05 UTC: changed=2, drift=2
@@ -71,4 +72,3 @@ Entropy: 4.265 -> 4.265
 - 2026-12-07 03:08:32 UTC: changed=2, drift=2
 - 2026-12-06 21:44:05 UTC: changed=3, drift=3
 - 2026-12-06 15:32:32 UTC: changed=3, drift=3
-- 2026-12-06 10:47:07 UTC: changed=2, drift=3
