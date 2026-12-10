@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-12-10 10:14:11 UTC
+Last run: 2026-12-10 17:12:28 UTC
 Files changed this run: 1
 Skew: 2 -> 2
-Entropy: 4.273 -> 4.281
+Entropy: 4.281 -> 4.289
 
 ## State Distribution
 
@@ -11,8 +11,8 @@ Entropy: 4.273 -> 4.281
 |---|---|---:|---:|
 | 0 | seed | 4 | 4 |
 | 1 | draft | 4 | 4 |
-| 2 | shape | 2 | 3 |
-| 3 | pulse | 4 | 3 |
+| 2 | shape | 3 | 3 |
+| 3 | pulse | 3 | 3 |
 | 4 | prune | 3 | 3 |
 | 5 | fuse | 2 | 2 |
 | 6 | trace | 3 | 3 |
@@ -26,8 +26,8 @@ Entropy: 4.273 -> 4.281
 | 14 | drift | 3 | 3 |
 | 15 | anchor | 4 | 4 |
 | 16 | glide | 2 | 2 |
-| 17 | spark | 4 | 4 |
-| 18 | lattice | 2 | 2 |
+| 17 | spark | 4 | 3 |
+| 18 | lattice | 2 | 3 |
 | 19 | zenith | 2 | 2 |
 
 ## App Distribution
@@ -58,10 +58,11 @@ Entropy: 4.273 -> 4.281
 
 ## This Run Changes
 
-- `apps/inventory/services.py`: 3 -> 2 (pulse -> shape, score=4.735)
+- `apps/support/validators.py`: 17 -> 18 (spark -> lattice, score=4.518)
 
 ## Recent History
 
+- 2026-12-10 17:12:28 UTC: changed=1, drift=2
 - 2026-12-10 10:14:11 UTC: changed=1, drift=2
 - 2026-12-10 05:00:15 UTC: changed=2, drift=2
 - 2026-12-09 15:32:36 UTC: changed=1, drift=2
@@ -71,4 +72,3 @@ Entropy: 4.273 -> 4.281
 - 2026-12-08 03:22:20 UTC: changed=1, drift=2
 - 2026-12-07 18:54:00 UTC: changed=1, drift=2
 - 2026-12-07 12:16:23 UTC: changed=1, drift=2
-- 2026-12-07 03:08:32 UTC: changed=2, drift=2

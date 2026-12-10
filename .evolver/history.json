@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-07-26 15:11:16 UTC",
-    "filesChanged": 1,
-    "driftAfter": 5,
-    "entropyAfter": 4.1509,
-    "changes": [
-      {
-        "path": "apps/accounts/views.py",
-        "from": 10,
-        "to": 11,
-        "fromLabel": "guard",
-        "toLabel": "orbit",
-        "score": 6.799230195833729
-      }
-    ]
-  },
-  {
     "timestamp": "2026-07-26 23:11:46 UTC",
     "filesChanged": 1,
     "driftAfter": 6,
@@ -8220,6 +8204,22 @@
         "fromLabel": "pulse",
         "toLabel": "shape",
         "score": 4.735250280801984
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-10 17:12:28 UTC",
+    "filesChanged": 1,
+    "driftAfter": 2,
+    "entropyAfter": 4.2892,
+    "changes": [
+      {
+        "path": "apps/support/validators.py",
+        "from": 17,
+        "to": 18,
+        "fromLabel": "spark",
+        "toLabel": "lattice",
+        "score": 4.518289904042038
       }
     ]
   }
