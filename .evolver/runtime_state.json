@@ -1,10 +1,10 @@
 {
-  "tick": 707,
+  "tick": 708,
   "fileTouches": {
     "apps/accounts/views.py": 698,
     "apps/orders/selectors.py": 695,
     "apps/orders/models.py": 681,
-    "apps/accounts/tasks.py": 676,
+    "apps/accounts/tasks.py": 708,
     "apps/support/models.py": 694,
     "apps/billing/tasks.py": 689,
     "apps/orders/tasks.py": 687,

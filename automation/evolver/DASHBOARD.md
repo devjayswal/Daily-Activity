@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-12-12 11:40:57 UTC
+Last run: 2026-12-12 17:27:45 UTC
 Files changed this run: 1
 Skew: 3 -> 3
-Entropy: 4.260 -> 4.260
+Entropy: 4.260 -> 4.252
 
 ## State Distribution
 
@@ -14,15 +14,15 @@ Entropy: 4.260 -> 4.260
 | 2 | shape | 3 | 3 |
 | 3 | pulse | 3 | 3 |
 | 4 | prune | 3 | 3 |
-| 5 | fuse | 2 | 3 |
-| 6 | trace | 3 | 2 |
+| 5 | fuse | 3 | 3 |
+| 6 | trace | 2 | 2 |
 | 7 | tilt | 2 | 2 |
 | 8 | merge | 4 | 4 |
 | 9 | burst | 3 | 3 |
 | 10 | guard | 2 | 2 |
 | 11 | orbit | 3 | 3 |
-| 12 | sync | 3 | 3 |
-| 13 | weave | 3 | 3 |
+| 12 | sync | 3 | 4 |
+| 13 | weave | 3 | 2 |
 | 14 | drift | 4 | 4 |
 | 15 | anchor | 4 | 4 |
 | 16 | glide | 1 | 1 |
@@ -34,7 +34,7 @@ Entropy: 4.260 -> 4.260
 
 | App | Dominant State | Count |
 |---|---|---:|
-| accounts | weave (13) | 2 |
+| accounts | sync (12) | 2 |
 | analytics | shape (2) | 2 |
 | billing | tilt (7) | 2 |
 | catalog | draft (1) | 2 |
@@ -52,16 +52,17 @@ Entropy: 4.260 -> 4.260
 | models | seed (0) | 2 |
 | selectors | merge (8) | 2 |
 | services | spark (17) | 2 |
-| tasks | weave (13) | 2 |
+| tasks | sync (12) | 1 |
 | validators | pulse (3) | 2 |
 | views | merge (8) | 2 |
 
 ## This Run Changes
 
-- `apps/billing/validators.py`: 6 -> 5 (trace -> fuse, score=4.624)
+- `apps/accounts/tasks.py`: 13 -> 12 (weave -> sync, score=4.587)
 
 ## Recent History
 
+- 2026-12-12 17:27:45 UTC: changed=1, drift=3
 - 2026-12-12 11:40:57 UTC: changed=1, drift=3
 - 2026-12-11 23:09:16 UTC: changed=3, drift=3
 - 2026-12-11 18:51:15 UTC: changed=3, drift=2
@@ -71,4 +72,3 @@ Entropy: 4.260 -> 4.260
 - 2026-12-09 15:32:36 UTC: changed=1, drift=2
 - 2026-12-09 06:28:24 UTC: changed=1, drift=2
 - 2026-12-08 13:39:26 UTC: changed=2, drift=2
-- 2026-12-08 07:25:05 UTC: changed=2, drift=2
