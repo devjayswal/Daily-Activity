@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-07-27 23:06:46 UTC",
-    "filesChanged": 2,
-    "driftAfter": 5,
-    "entropyAfter": 4.1509,
-    "changes": [
-      {
-        "path": "apps/analytics/models.py",
-        "from": 7,
-        "to": 8,
-        "fromLabel": "tilt",
-        "toLabel": "merge",
-        "score": 4.50369735044621
-      },
-      {
-        "path": "apps/notifications/services.py",
-        "from": 17,
-        "to": 16,
-        "fromLabel": "spark",
-        "toLabel": "glide",
-        "score": 4.525312550815358
-      }
-    ]
-  },
-  {
     "timestamp": "2026-07-28 05:42:52 UTC",
     "filesChanged": 1,
     "driftAfter": 5,
@@ -8228,6 +8204,30 @@
         "fromLabel": "weave",
         "toLabel": "sync",
         "score": 4.587428359361508
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-12 21:43:54 UTC",
+    "filesChanged": 2,
+    "driftAfter": 3,
+    "entropyAfter": 4.2314,
+    "changes": [
+      {
+        "path": "apps/support/tasks.py",
+        "from": 5,
+        "to": 6,
+        "fromLabel": "fuse",
+        "toLabel": "trace",
+        "score": 4.544836667489707
+      },
+      {
+        "path": "apps/payments/tasks.py",
+        "from": 19,
+        "to": 18,
+        "fromLabel": "zenith",
+        "toLabel": "lattice",
+        "score": 4.577377792547238
       }
     ]
   }
