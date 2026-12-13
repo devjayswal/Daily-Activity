@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-07-28 16:10:53 UTC",
-    "filesChanged": 2,
-    "driftAfter": 6,
-    "entropyAfter": 4.14,
-    "changes": [
-      {
-        "path": "apps/reporting/selectors.py",
-        "from": 9,
-        "to": 8,
-        "fromLabel": "burst",
-        "toLabel": "merge",
-        "score": 2.2086132570569332
-      },
-      {
-        "path": "apps/payments/services.py",
-        "from": 3,
-        "to": 4,
-        "fromLabel": "pulse",
-        "toLabel": "prune",
-        "score": 4.759103244350091
-      }
-    ]
-  },
-  {
     "timestamp": "2026-07-28 23:03:26 UTC",
     "filesChanged": 1,
     "driftAfter": 6,
@@ -8244,6 +8220,30 @@
         "fromLabel": "guard",
         "toLabel": "burst",
         "score": 1.7205875751830837
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-13 16:43:02 UTC",
+    "filesChanged": 2,
+    "driftAfter": 5,
+    "entropyAfter": 4.1794,
+    "changes": [
+      {
+        "path": "apps/analytics/models.py",
+        "from": 16,
+        "to": 17,
+        "fromLabel": "glide",
+        "toLabel": "spark",
+        "score": -2.530648678594615
+      },
+      {
+        "path": "apps/billing/models.py",
+        "from": 12,
+        "to": 13,
+        "fromLabel": "sync",
+        "toLabel": "weave",
+        "score": 4.6694907011951505
       }
     ]
   }
