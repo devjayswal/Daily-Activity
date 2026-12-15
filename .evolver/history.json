@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-07-31 09:02:24 UTC",
-    "filesChanged": 1,
-    "driftAfter": 6,
-    "entropyAfter": 4.14,
-    "changes": [
-      {
-        "path": "apps/support/validators.py",
-        "from": 2,
-        "to": 1,
-        "fromLabel": "shape",
-        "toLabel": "draft",
-        "score": 4.482022099220837
-      }
-    ]
-  },
-  {
     "timestamp": "2026-07-31 15:54:45 UTC",
     "filesChanged": 2,
     "driftAfter": 6,
@@ -8252,6 +8236,22 @@
         "fromLabel": "anchor",
         "toLabel": "glide",
         "score": 6.940121493711474
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-15 11:06:11 UTC",
+    "filesChanged": 1,
+    "driftAfter": 4,
+    "entropyAfter": 4.2461,
+    "changes": [
+      {
+        "path": "apps/reporting/selectors.py",
+        "from": 6,
+        "to": 7,
+        "fromLabel": "trace",
+        "toLabel": "tilt",
+        "score": 4.776497866582424
       }
     ]
   }
