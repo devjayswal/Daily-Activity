@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-12-16 09:41:53 UTC
+Last run: 2026-12-16 13:58:16 UTC
 Files changed this run: 3
 Skew: 3 -> 3
-Entropy: 4.259 -> 4.250
+Entropy: 4.250 -> 4.230
 
 ## State Distribution
 
@@ -11,20 +11,20 @@ Entropy: 4.259 -> 4.250
 |---|---|---:|---:|
 | 0 | seed | 4 | 4 |
 | 1 | draft | 4 | 4 |
-| 2 | shape | 3 | 2 |
+| 2 | shape | 2 | 2 |
 | 3 | pulse | 2 | 2 |
-| 4 | prune | 3 | 4 |
-| 5 | fuse | 3 | 2 |
-| 6 | trace | 2 | 3 |
+| 4 | prune | 4 | 4 |
+| 5 | fuse | 2 | 2 |
+| 6 | trace | 3 | 3 |
 | 7 | tilt | 3 | 3 |
-| 8 | merge | 4 | 4 |
-| 9 | burst | 4 | 4 |
+| 8 | merge | 4 | 3 |
+| 9 | burst | 4 | 5 |
 | 10 | guard | 2 | 2 |
 | 11 | orbit | 3 | 3 |
-| 12 | sync | 2 | 2 |
-| 13 | weave | 3 | 3 |
-| 14 | drift | 4 | 4 |
-| 15 | anchor | 3 | 3 |
+| 12 | sync | 2 | 3 |
+| 13 | weave | 3 | 2 |
+| 14 | drift | 4 | 5 |
+| 15 | anchor | 3 | 2 |
 | 16 | glide | 2 | 2 |
 | 17 | spark | 5 | 5 |
 | 18 | lattice | 2 | 2 |
@@ -52,18 +52,19 @@ Entropy: 4.259 -> 4.250
 | models | spark (17) | 2 |
 | selectors | orbit (11) | 2 |
 | services | burst (9) | 2 |
-| tasks | sync (12) | 1 |
+| tasks | sync (12) | 2 |
 | validators | prune (4) | 3 |
 | views | merge (8) | 2 |
 
 ## This Run Changes
 
-- `apps/reporting/validators.py`: 3 -> 4 (pulse -> prune, score=-0.240)
-- `apps/analytics/views.py`: 2 -> 3 (shape -> pulse, score=6.840)
-- `apps/billing/views.py`: 5 -> 6 (fuse -> trace, score=4.747)
+- `apps/accounts/services.py`: 15 -> 14 (anchor -> drift, score=4.528)
+- `apps/orders/tasks.py`: 13 -> 12 (weave -> sync, score=4.739)
+- `apps/catalog/selectors.py`: 8 -> 9 (merge -> burst, score=4.429)
 
 ## Recent History
 
+- 2026-12-16 13:58:16 UTC: changed=3, drift=3
 - 2026-12-16 09:41:53 UTC: changed=3, drift=3
 - 2026-12-16 02:17:39 UTC: changed=1, drift=3
 - 2026-12-15 22:04:03 UTC: changed=2, drift=5
@@ -73,4 +74,3 @@ Entropy: 4.259 -> 4.250
 - 2026-12-14 04:42:35 UTC: changed=2, drift=5
 - 2026-12-13 16:43:02 UTC: changed=2, drift=5
 - 2026-12-13 09:30:00 UTC: changed=3, drift=3
-- 2026-12-12 21:43:54 UTC: changed=2, drift=3
