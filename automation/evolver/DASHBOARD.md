@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-12-16 13:58:16 UTC
-Files changed this run: 3
+Last run: 2026-12-16 17:00:05 UTC
+Files changed this run: 1
 Skew: 3 -> 3
-Entropy: 4.250 -> 4.230
+Entropy: 4.230 -> 4.244
 
 ## State Distribution
 
@@ -17,14 +17,14 @@ Entropy: 4.250 -> 4.230
 | 5 | fuse | 2 | 2 |
 | 6 | trace | 3 | 3 |
 | 7 | tilt | 3 | 3 |
-| 8 | merge | 4 | 3 |
-| 9 | burst | 4 | 5 |
+| 8 | merge | 3 | 3 |
+| 9 | burst | 5 | 5 |
 | 10 | guard | 2 | 2 |
 | 11 | orbit | 3 | 3 |
-| 12 | sync | 2 | 3 |
-| 13 | weave | 3 | 2 |
-| 14 | drift | 4 | 5 |
-| 15 | anchor | 3 | 2 |
+| 12 | sync | 3 | 3 |
+| 13 | weave | 2 | 3 |
+| 14 | drift | 5 | 4 |
+| 15 | anchor | 2 | 2 |
 | 16 | glide | 2 | 2 |
 | 17 | spark | 5 | 5 |
 | 18 | lattice | 2 | 2 |
@@ -43,7 +43,7 @@ Entropy: 4.250 -> 4.230
 | orders | guard (10) | 1 |
 | payments | seed (0) | 2 |
 | reporting | spark (17) | 2 |
-| support | drift (14) | 2 |
+| support | drift (14) | 1 |
 
 ## Role Distribution
 
@@ -58,12 +58,11 @@ Entropy: 4.250 -> 4.230
 
 ## This Run Changes
 
-- `apps/accounts/services.py`: 15 -> 14 (anchor -> drift, score=4.528)
-- `apps/orders/tasks.py`: 13 -> 12 (weave -> sync, score=4.739)
-- `apps/catalog/selectors.py`: 8 -> 9 (merge -> burst, score=4.429)
+- `apps/support/selectors.py`: 14 -> 13 (drift -> weave, score=4.703)
 
 ## Recent History
 
+- 2026-12-16 17:00:05 UTC: changed=1, drift=3
 - 2026-12-16 13:58:16 UTC: changed=3, drift=3
 - 2026-12-16 09:41:53 UTC: changed=3, drift=3
 - 2026-12-16 02:17:39 UTC: changed=1, drift=3
@@ -73,4 +72,3 @@ Entropy: 4.250 -> 4.230
 - 2026-12-14 18:03:21 UTC: changed=2, drift=5
 - 2026-12-14 04:42:35 UTC: changed=2, drift=5
 - 2026-12-13 16:43:02 UTC: changed=2, drift=5
-- 2026-12-13 09:30:00 UTC: changed=3, drift=3

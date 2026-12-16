@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-08-02 05:57:39 UTC",
-    "filesChanged": 1,
-    "driftAfter": 6,
-    "entropyAfter": 4.1417,
-    "changes": [
-      {
-        "path": "apps/inventory/selectors.py",
-        "from": 17,
-        "to": 18,
-        "fromLabel": "spark",
-        "toLabel": "lattice",
-        "score": 3.17451878557285
-      }
-    ]
-  },
-  {
     "timestamp": "2026-08-02 08:26:42 UTC",
     "filesChanged": 2,
     "driftAfter": 6,
@@ -8260,6 +8244,22 @@
         "fromLabel": "merge",
         "toLabel": "burst",
         "score": 4.4291720295057555
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-16 17:00:05 UTC",
+    "filesChanged": 1,
+    "driftAfter": 3,
+    "entropyAfter": 4.2444,
+    "changes": [
+      {
+        "path": "apps/support/selectors.py",
+        "from": 14,
+        "to": 13,
+        "fromLabel": "drift",
+        "toLabel": "weave",
+        "score": 4.702910839650277
       }
     ]
   }
