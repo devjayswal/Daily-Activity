@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-08-01 08:29:59 UTC",
-    "filesChanged": 2,
-    "driftAfter": 6,
-    "entropyAfter": 4.1461,
-    "changes": [
-      {
-        "path": "apps/orders/models.py",
-        "from": 10,
-        "to": 11,
-        "fromLabel": "guard",
-        "toLabel": "orbit",
-        "score": 4.6418820495122946
-      },
-      {
-        "path": "apps/catalog/services.py",
-        "from": 0,
-        "to": 19,
-        "fromLabel": "seed",
-        "toLabel": "zenith",
-        "score": 4.658485006401448
-      }
-    ]
-  },
-  {
     "timestamp": "2026-08-01 14:54:19 UTC",
     "filesChanged": 2,
     "driftAfter": 6,
@@ -8252,6 +8228,22 @@
         "fromLabel": "sync",
         "toLabel": "orbit",
         "score": 4.530397199796361
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-16 02:17:39 UTC",
+    "filesChanged": 1,
+    "driftAfter": 3,
+    "entropyAfter": 4.2587,
+    "changes": [
+      {
+        "path": "apps/catalog/services.py",
+        "from": 17,
+        "to": 16,
+        "fromLabel": "spark",
+        "toLabel": "glide",
+        "score": 9.073651688290957
       }
     ]
   }

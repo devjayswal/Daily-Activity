@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-12-15 22:04:03 UTC
-Files changed this run: 2
-Skew: 4 -> 5
-Entropy: 4.246 -> 4.227
+Last run: 2026-12-16 02:17:39 UTC
+Files changed this run: 1
+Skew: 5 -> 3
+Entropy: 4.227 -> 4.259
 
 ## State Distribution
 
@@ -20,14 +20,14 @@ Entropy: 4.246 -> 4.227
 | 8 | merge | 4 | 4 |
 | 9 | burst | 4 | 4 |
 | 10 | guard | 2 | 2 |
-| 11 | orbit | 2 | 3 |
-| 12 | sync | 3 | 2 |
+| 11 | orbit | 3 | 3 |
+| 12 | sync | 2 | 2 |
 | 13 | weave | 3 | 3 |
 | 14 | drift | 4 | 4 |
 | 15 | anchor | 3 | 3 |
-| 16 | glide | 1 | 1 |
-| 17 | spark | 5 | 6 |
-| 18 | lattice | 3 | 2 |
+| 16 | glide | 1 | 2 |
+| 17 | spark | 6 | 5 |
+| 18 | lattice | 2 | 2 |
 | 19 | zenith | 2 | 2 |
 
 ## App Distribution
@@ -51,18 +51,18 @@ Entropy: 4.246 -> 4.227
 |---|---|---:|
 | models | spark (17) | 2 |
 | selectors | orbit (11) | 2 |
-| services | spark (17) | 3 |
+| services | burst (9) | 2 |
 | tasks | sync (12) | 1 |
 | validators | prune (4) | 2 |
 | views | merge (8) | 2 |
 
 ## This Run Changes
 
-- `apps/notifications/services.py`: 18 -> 17 (lattice -> spark, score=2.437)
-- `apps/accounts/selectors.py`: 12 -> 11 (sync -> orbit, score=4.530)
+- `apps/catalog/services.py`: 17 -> 16 (spark -> glide, score=9.074)
 
 ## Recent History
 
+- 2026-12-16 02:17:39 UTC: changed=1, drift=3
 - 2026-12-15 22:04:03 UTC: changed=2, drift=5
 - 2026-12-15 11:06:11 UTC: changed=1, drift=4
 - 2026-12-15 00:56:42 UTC: changed=1, drift=4
@@ -72,4 +72,3 @@ Entropy: 4.246 -> 4.227
 - 2026-12-13 09:30:00 UTC: changed=3, drift=3
 - 2026-12-12 21:43:54 UTC: changed=2, drift=3
 - 2026-12-12 17:27:45 UTC: changed=1, drift=3
-- 2026-12-12 11:40:57 UTC: changed=1, drift=3
