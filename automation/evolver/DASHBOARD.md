@@ -1,20 +1,20 @@
 # Evolver Dashboard
 
-Last run: 2026-12-16 22:05:04 UTC
+Last run: 2026-12-17 02:05:05 UTC
 Files changed this run: 2
 Skew: 3 -> 3
-Entropy: 4.244 -> 4.261
+Entropy: 4.261 -> 4.269
 
 ## State Distribution
 
 | State | Label | Before | After |
 |---|---|---:|---:|
-| 0 | seed | 4 | 4 |
+| 0 | seed | 4 | 3 |
 | 1 | draft | 4 | 4 |
 | 2 | shape | 2 | 2 |
 | 3 | pulse | 2 | 2 |
-| 4 | prune | 4 | 3 |
-| 5 | fuse | 2 | 3 |
+| 4 | prune | 3 | 3 |
+| 5 | fuse | 3 | 3 |
 | 6 | trace | 3 | 3 |
 | 7 | tilt | 3 | 3 |
 | 8 | merge | 3 | 3 |
@@ -23,12 +23,12 @@ Entropy: 4.244 -> 4.261
 | 11 | orbit | 3 | 3 |
 | 12 | sync | 3 | 3 |
 | 13 | weave | 3 | 3 |
-| 14 | drift | 4 | 3 |
-| 15 | anchor | 2 | 3 |
-| 16 | glide | 2 | 2 |
+| 14 | drift | 3 | 3 |
+| 15 | anchor | 3 | 2 |
+| 16 | glide | 2 | 3 |
 | 17 | spark | 5 | 5 |
 | 18 | lattice | 2 | 2 |
-| 19 | zenith | 2 | 2 |
+| 19 | zenith | 2 | 3 |
 
 ## App Distribution
 
@@ -41,7 +41,7 @@ Entropy: 4.244 -> 4.261
 | inventory | seed (0) | 1 |
 | notifications | glide (16) | 1 |
 | orders | guard (10) | 1 |
-| payments | seed (0) | 2 |
+| payments | seed (0) | 1 |
 | reporting | spark (17) | 2 |
 | support | drift (14) | 1 |
 
@@ -58,11 +58,12 @@ Entropy: 4.244 -> 4.261
 
 ## This Run Changes
 
-- `apps/inventory/selectors.py`: 14 -> 15 (drift -> anchor, score=4.527)
-- `apps/reporting/tasks.py`: 4 -> 5 (prune -> fuse, score=4.769)
+- `apps/payments/views.py`: 15 -> 16 (anchor -> glide, score=4.505)
+- `apps/payments/validators.py`: 0 -> 19 (seed -> zenith, score=4.607)
 
 ## Recent History
 
+- 2026-12-17 02:05:05 UTC: changed=2, drift=3
 - 2026-12-16 22:05:04 UTC: changed=2, drift=3
 - 2026-12-16 17:00:05 UTC: changed=1, drift=3
 - 2026-12-16 13:58:16 UTC: changed=3, drift=3
@@ -72,4 +73,3 @@ Entropy: 4.244 -> 4.261
 - 2026-12-15 11:06:11 UTC: changed=1, drift=4
 - 2026-12-15 00:56:42 UTC: changed=1, drift=4
 - 2026-12-14 18:03:21 UTC: changed=2, drift=5
-- 2026-12-14 04:42:35 UTC: changed=2, drift=5
