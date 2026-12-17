@@ -1,23 +1,23 @@
 # Evolver Dashboard
 
-Last run: 2026-12-17 12:45:10 UTC
-Files changed this run: 1
+Last run: 2026-12-17 18:47:46 UTC
+Files changed this run: 3
 Skew: 3 -> 3
-Entropy: 4.269 -> 4.269
+Entropy: 4.269 -> 4.275
 
 ## State Distribution
 
 | State | Label | Before | After |
 |---|---|---:|---:|
 | 0 | seed | 3 | 3 |
-| 1 | draft | 4 | 4 |
-| 2 | shape | 2 | 2 |
+| 1 | draft | 4 | 3 |
+| 2 | shape | 2 | 3 |
 | 3 | pulse | 2 | 2 |
 | 4 | prune | 3 | 3 |
 | 5 | fuse | 3 | 3 |
 | 6 | trace | 3 | 3 |
-| 7 | tilt | 3 | 3 |
-| 8 | merge | 3 | 3 |
+| 7 | tilt | 3 | 2 |
+| 8 | merge | 3 | 4 |
 | 9 | burst | 5 | 5 |
 | 10 | guard | 2 | 2 |
 | 11 | orbit | 3 | 3 |
@@ -25,10 +25,10 @@ Entropy: 4.269 -> 4.269
 | 13 | weave | 3 | 3 |
 | 14 | drift | 3 | 3 |
 | 15 | anchor | 2 | 2 |
-| 16 | glide | 3 | 3 |
-| 17 | spark | 5 | 5 |
-| 18 | lattice | 2 | 3 |
-| 19 | zenith | 3 | 2 |
+| 16 | glide | 3 | 4 |
+| 17 | spark | 5 | 4 |
+| 18 | lattice | 3 | 3 |
+| 19 | zenith | 2 | 2 |
 
 ## App Distribution
 
@@ -36,7 +36,7 @@ Entropy: 4.269 -> 4.269
 |---|---|---:|
 | accounts | sync (12) | 2 |
 | analytics | burst (9) | 2 |
-| billing | tilt (7) | 2 |
+| billing | weave (13) | 1 |
 | catalog | draft (1) | 2 |
 | inventory | seed (0) | 1 |
 | notifications | glide (16) | 1 |
@@ -58,10 +58,13 @@ Entropy: 4.269 -> 4.269
 
 ## This Run Changes
 
-- `apps/orders/views.py`: 19 -> 18 (zenith -> lattice, score=4.686)
+- `apps/billing/tasks.py`: 7 -> 8 (tilt -> merge, score=4.664)
+- `apps/inventory/tasks.py`: 17 -> 16 (spark -> glide, score=4.525)
+- `apps/reporting/views.py`: 1 -> 2 (draft -> shape, score=4.533)
 
 ## Recent History
 
+- 2026-12-17 18:47:46 UTC: changed=3, drift=3
 - 2026-12-17 12:45:10 UTC: changed=1, drift=3
 - 2026-12-17 02:05:05 UTC: changed=2, drift=3
 - 2026-12-16 22:05:04 UTC: changed=2, drift=3
@@ -71,4 +74,3 @@ Entropy: 4.269 -> 4.269
 - 2026-12-16 02:17:39 UTC: changed=1, drift=3
 - 2026-12-15 22:04:03 UTC: changed=2, drift=5
 - 2026-12-15 11:06:11 UTC: changed=1, drift=4
-- 2026-12-15 00:56:42 UTC: changed=1, drift=4
