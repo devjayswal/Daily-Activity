@@ -1,15 +1,15 @@
 # Evolver Dashboard
 
-Last run: 2026-12-17 02:05:05 UTC
-Files changed this run: 2
+Last run: 2026-12-17 12:45:10 UTC
+Files changed this run: 1
 Skew: 3 -> 3
-Entropy: 4.261 -> 4.269
+Entropy: 4.269 -> 4.269
 
 ## State Distribution
 
 | State | Label | Before | After |
 |---|---|---:|---:|
-| 0 | seed | 4 | 3 |
+| 0 | seed | 3 | 3 |
 | 1 | draft | 4 | 4 |
 | 2 | shape | 2 | 2 |
 | 3 | pulse | 2 | 2 |
@@ -24,11 +24,11 @@ Entropy: 4.261 -> 4.269
 | 12 | sync | 3 | 3 |
 | 13 | weave | 3 | 3 |
 | 14 | drift | 3 | 3 |
-| 15 | anchor | 3 | 2 |
-| 16 | glide | 2 | 3 |
+| 15 | anchor | 2 | 2 |
+| 16 | glide | 3 | 3 |
 | 17 | spark | 5 | 5 |
-| 18 | lattice | 2 | 2 |
-| 19 | zenith | 2 | 3 |
+| 18 | lattice | 2 | 3 |
+| 19 | zenith | 3 | 2 |
 
 ## App Distribution
 
@@ -58,11 +58,11 @@ Entropy: 4.261 -> 4.269
 
 ## This Run Changes
 
-- `apps/payments/views.py`: 15 -> 16 (anchor -> glide, score=4.505)
-- `apps/payments/validators.py`: 0 -> 19 (seed -> zenith, score=4.607)
+- `apps/orders/views.py`: 19 -> 18 (zenith -> lattice, score=4.686)
 
 ## Recent History
 
+- 2026-12-17 12:45:10 UTC: changed=1, drift=3
 - 2026-12-17 02:05:05 UTC: changed=2, drift=3
 - 2026-12-16 22:05:04 UTC: changed=2, drift=3
 - 2026-12-16 17:00:05 UTC: changed=1, drift=3
@@ -72,4 +72,3 @@ Entropy: 4.261 -> 4.269
 - 2026-12-15 22:04:03 UTC: changed=2, drift=5
 - 2026-12-15 11:06:11 UTC: changed=1, drift=4
 - 2026-12-15 00:56:42 UTC: changed=1, drift=4
-- 2026-12-14 18:03:21 UTC: changed=2, drift=5
