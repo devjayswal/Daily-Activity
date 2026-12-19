@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-08-05 05:36:50 UTC",
-    "filesChanged": 2,
-    "driftAfter": 6,
-    "entropyAfter": 4.14,
-    "changes": [
-      {
-        "path": "apps/inventory/models.py",
-        "from": 5,
-        "to": 4,
-        "fromLabel": "fuse",
-        "toLabel": "prune",
-        "score": 4.666060959170305
-      },
-      {
-        "path": "apps/payments/views.py",
-        "from": 16,
-        "to": 15,
-        "fromLabel": "glide",
-        "toLabel": "anchor",
-        "score": 4.80497463321324
-      }
-    ]
-  },
-  {
     "timestamp": "2026-08-05 08:49:48 UTC",
     "filesChanged": 1,
     "driftAfter": 6,
@@ -8276,6 +8252,30 @@
         "fromLabel": "shape",
         "toLabel": "pulse",
         "score": 4.62707172958858
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-19 11:54:46 UTC",
+    "filesChanged": 2,
+    "driftAfter": 2,
+    "entropyAfter": 4.2892,
+    "changes": [
+      {
+        "path": "apps/catalog/tasks.py",
+        "from": 3,
+        "to": 2,
+        "fromLabel": "pulse",
+        "toLabel": "shape",
+        "score": 4.5416545582686485
+      },
+      {
+        "path": "apps/orders/selectors.py",
+        "from": 8,
+        "to": 7,
+        "fromLabel": "merge",
+        "toLabel": "tilt",
+        "score": 4.438089002771848
       }
     ]
   }

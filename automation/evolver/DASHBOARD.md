@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-12-19 08:44:02 UTC
-Files changed this run: 1
+Last run: 2026-12-19 11:54:46 UTC
+Files changed this run: 2
 Skew: 2 -> 2
-Entropy: 4.281 -> 4.281
+Entropy: 4.281 -> 4.289
 
 ## State Distribution
 
@@ -11,13 +11,13 @@ Entropy: 4.281 -> 4.281
 |---|---|---:|---:|
 | 0 | seed | 3 | 3 |
 | 1 | draft | 2 | 2 |
-| 2 | shape | 3 | 2 |
-| 3 | pulse | 2 | 3 |
+| 2 | shape | 2 | 3 |
+| 3 | pulse | 3 | 2 |
 | 4 | prune | 3 | 3 |
 | 5 | fuse | 3 | 3 |
 | 6 | trace | 3 | 3 |
-| 7 | tilt | 2 | 2 |
-| 8 | merge | 4 | 4 |
+| 7 | tilt | 2 | 3 |
+| 8 | merge | 4 | 3 |
 | 9 | burst | 4 | 4 |
 | 10 | guard | 3 | 3 |
 | 11 | orbit | 2 | 2 |
@@ -58,10 +58,12 @@ Entropy: 4.281 -> 4.281
 
 ## This Run Changes
 
-- `apps/analytics/selectors.py`: 2 -> 3 (shape -> pulse, score=4.627)
+- `apps/catalog/tasks.py`: 3 -> 2 (pulse -> shape, score=4.542)
+- `apps/orders/selectors.py`: 8 -> 7 (merge -> tilt, score=4.438)
 
 ## Recent History
 
+- 2026-12-19 11:54:46 UTC: changed=2, drift=2
 - 2026-12-19 08:44:02 UTC: changed=1, drift=2
 - 2026-12-19 01:03:27 UTC: changed=3, drift=2
 - 2026-12-18 12:20:45 UTC: changed=2, drift=2
@@ -71,4 +73,3 @@ Entropy: 4.281 -> 4.281
 - 2026-12-17 02:05:05 UTC: changed=2, drift=3
 - 2026-12-16 22:05:04 UTC: changed=2, drift=3
 - 2026-12-16 17:00:05 UTC: changed=1, drift=3
-- 2026-12-16 13:58:16 UTC: changed=3, drift=3
