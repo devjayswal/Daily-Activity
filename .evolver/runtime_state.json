@@ -1,5 +1,5 @@
 {
-  "tick": 727,
+  "tick": 728,
   "fileTouches": {
     "apps/accounts/views.py": 698,
     "apps/orders/selectors.py": 695,
@@ -57,7 +57,7 @@
     "apps/billing/services.py": 705,
     "apps/support/selectors.py": 720,
     "apps/catalog/validators.py": 702,
-    "apps/analytics/selectors.py": 693,
+    "apps/analytics/selectors.py": 728,
     "apps/analytics/models.py": 711,
     "apps/support/views.py": 699,
     "apps/billing/selectors.py": 701
