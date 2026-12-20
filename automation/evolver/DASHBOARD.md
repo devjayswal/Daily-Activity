@@ -1,30 +1,30 @@
 # Evolver Dashboard
 
-Last run: 2026-12-20 11:52:53 UTC
-Files changed this run: 3
-Skew: 2 -> 3
-Entropy: 4.289 -> 4.268
+Last run: 2026-12-20 18:15:18 UTC
+Files changed this run: 1
+Skew: 3 -> 3
+Entropy: 4.268 -> 4.268
 
 ## State Distribution
 
 | State | Label | Before | After |
 |---|---|---:|---:|
-| 0 | seed | 2 | 1 |
-| 1 | draft | 3 | 4 |
+| 0 | seed | 1 | 1 |
+| 1 | draft | 4 | 4 |
 | 2 | shape | 3 | 3 |
 | 3 | pulse | 2 | 2 |
 | 4 | prune | 3 | 3 |
 | 5 | fuse | 3 | 3 |
 | 6 | trace | 3 | 3 |
-| 7 | tilt | 3 | 4 |
-| 8 | merge | 3 | 2 |
+| 7 | tilt | 4 | 4 |
+| 8 | merge | 2 | 2 |
 | 9 | burst | 3 | 3 |
-| 10 | guard | 4 | 3 |
-| 11 | orbit | 2 | 3 |
+| 10 | guard | 3 | 3 |
+| 11 | orbit | 3 | 3 |
 | 12 | sync | 4 | 4 |
 | 13 | weave | 3 | 3 |
-| 14 | drift | 2 | 2 |
-| 15 | anchor | 3 | 3 |
+| 14 | drift | 2 | 3 |
+| 15 | anchor | 3 | 2 |
 | 16 | glide | 4 | 4 |
 | 17 | spark | 3 | 3 |
 | 18 | lattice | 4 | 4 |
@@ -43,7 +43,7 @@ Entropy: 4.289 -> 4.268
 | orders | guard (10) | 1 |
 | payments | draft (1) | 1 |
 | reporting | spark (17) | 1 |
-| support | anchor (15) | 2 |
+| support | anchor (15) | 1 |
 
 ## Role Distribution
 
@@ -58,12 +58,11 @@ Entropy: 4.289 -> 4.268
 
 ## This Run Changes
 
-- `apps/accounts/validators.py`: 10 -> 11 (guard -> orbit, score=4.472)
-- `apps/notifications/views.py`: 8 -> 7 (merge -> tilt, score=4.619)
-- `apps/accounts/views.py`: 0 -> 1 (seed -> draft, score=1.160)
+- `apps/support/views.py`: 15 -> 14 (anchor -> drift, score=4.648)
 
 ## Recent History
 
+- 2026-12-20 18:15:18 UTC: changed=1, drift=3
 - 2026-12-20 11:52:53 UTC: changed=3, drift=3
 - 2026-12-20 08:46:23 UTC: changed=2, drift=2
 - 2026-12-19 11:54:46 UTC: changed=2, drift=2
@@ -73,4 +72,3 @@ Entropy: 4.289 -> 4.268
 - 2026-12-18 01:24:22 UTC: changed=1, drift=2
 - 2026-12-17 18:47:46 UTC: changed=3, drift=3
 - 2026-12-17 12:45:10 UTC: changed=1, drift=3
-- 2026-12-17 02:05:05 UTC: changed=2, drift=3
