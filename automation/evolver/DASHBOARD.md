@@ -1,26 +1,26 @@
 # Evolver Dashboard
 
-Last run: 2026-12-21 09:48:49 UTC
-Files changed this run: 1
-Skew: 3 -> 2
-Entropy: 4.268 -> 4.289
+Last run: 2026-12-21 14:43:33 UTC
+Files changed this run: 3
+Skew: 2 -> 2
+Entropy: 4.289 -> 4.273
 
 ## State Distribution
 
 | State | Label | Before | After |
 |---|---|---:|---:|
-| 0 | seed | 1 | 2 |
-| 1 | draft | 4 | 3 |
-| 2 | shape | 3 | 3 |
-| 3 | pulse | 2 | 2 |
-| 4 | prune | 3 | 3 |
+| 0 | seed | 2 | 2 |
+| 1 | draft | 3 | 4 |
+| 2 | shape | 3 | 2 |
+| 3 | pulse | 2 | 3 |
+| 4 | prune | 3 | 2 |
 | 5 | fuse | 3 | 3 |
 | 6 | trace | 3 | 3 |
 | 7 | tilt | 4 | 4 |
 | 8 | merge | 2 | 2 |
 | 9 | burst | 3 | 3 |
-| 10 | guard | 3 | 3 |
-| 11 | orbit | 3 | 3 |
+| 10 | guard | 3 | 4 |
+| 11 | orbit | 3 | 2 |
 | 12 | sync | 4 | 4 |
 | 13 | weave | 3 | 3 |
 | 14 | drift | 3 | 3 |
@@ -50,18 +50,21 @@ Entropy: 4.268 -> 4.289
 | Role | Dominant State | Count |
 |---|---|---:|
 | models | spark (17) | 2 |
-| selectors | orbit (11) | 2 |
+| selectors | burst (9) | 2 |
 | services | drift (14) | 1 |
 | tasks | sync (12) | 2 |
-| validators | prune (4) | 3 |
+| validators | prune (4) | 2 |
 | views | draft (1) | 1 |
 
 ## This Run Changes
 
-- `apps/catalog/models.py`: 1 -> 0 (draft -> seed, score=6.815)
+- `apps/notifications/validators.py`: 4 -> 3 (prune -> pulse, score=4.650)
+- `apps/billing/selectors.py`: 11 -> 10 (orbit -> guard, score=4.375)
+- `apps/inventory/services.py`: 2 -> 1 (shape -> draft, score=4.411)
 
 ## Recent History
 
+- 2026-12-21 14:43:33 UTC: changed=3, drift=2
 - 2026-12-21 09:48:49 UTC: changed=1, drift=2
 - 2026-12-20 18:15:18 UTC: changed=1, drift=3
 - 2026-12-20 11:52:53 UTC: changed=3, drift=3
@@ -71,4 +74,3 @@ Entropy: 4.268 -> 4.289
 - 2026-12-19 01:03:27 UTC: changed=3, drift=2
 - 2026-12-18 12:20:45 UTC: changed=2, drift=2
 - 2026-12-18 01:24:22 UTC: changed=1, drift=2
-- 2026-12-17 18:47:46 UTC: changed=3, drift=3
