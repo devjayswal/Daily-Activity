@@ -1,16 +1,16 @@
 # Evolver Dashboard
 
-Last run: 2026-12-20 18:15:18 UTC
+Last run: 2026-12-21 09:48:49 UTC
 Files changed this run: 1
-Skew: 3 -> 3
-Entropy: 4.268 -> 4.268
+Skew: 3 -> 2
+Entropy: 4.268 -> 4.289
 
 ## State Distribution
 
 | State | Label | Before | After |
 |---|---|---:|---:|
-| 0 | seed | 1 | 1 |
-| 1 | draft | 4 | 4 |
+| 0 | seed | 1 | 2 |
+| 1 | draft | 4 | 3 |
 | 2 | shape | 3 | 3 |
 | 3 | pulse | 2 | 2 |
 | 4 | prune | 3 | 3 |
@@ -23,8 +23,8 @@ Entropy: 4.268 -> 4.268
 | 11 | orbit | 3 | 3 |
 | 12 | sync | 4 | 4 |
 | 13 | weave | 3 | 3 |
-| 14 | drift | 2 | 3 |
-| 15 | anchor | 3 | 2 |
+| 14 | drift | 3 | 3 |
+| 15 | anchor | 2 | 2 |
 | 16 | glide | 4 | 4 |
 | 17 | spark | 3 | 3 |
 | 18 | lattice | 4 | 4 |
@@ -37,7 +37,7 @@ Entropy: 4.268 -> 4.268
 | accounts | sync (12) | 2 |
 | analytics | pulse (3) | 2 |
 | billing | weave (13) | 1 |
-| catalog | draft (1) | 2 |
+| catalog | seed (0) | 1 |
 | inventory | zenith (19) | 1 |
 | notifications | glide (16) | 1 |
 | orders | guard (10) | 1 |
@@ -58,10 +58,11 @@ Entropy: 4.268 -> 4.268
 
 ## This Run Changes
 
-- `apps/support/views.py`: 15 -> 14 (anchor -> drift, score=4.648)
+- `apps/catalog/models.py`: 1 -> 0 (draft -> seed, score=6.815)
 
 ## Recent History
 
+- 2026-12-21 09:48:49 UTC: changed=1, drift=2
 - 2026-12-20 18:15:18 UTC: changed=1, drift=3
 - 2026-12-20 11:52:53 UTC: changed=3, drift=3
 - 2026-12-20 08:46:23 UTC: changed=2, drift=2
@@ -71,4 +72,3 @@ Entropy: 4.268 -> 4.268
 - 2026-12-18 12:20:45 UTC: changed=2, drift=2
 - 2026-12-18 01:24:22 UTC: changed=1, drift=2
 - 2026-12-17 18:47:46 UTC: changed=3, drift=3
-- 2026-12-17 12:45:10 UTC: changed=1, drift=3
