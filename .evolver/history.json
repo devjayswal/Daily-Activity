@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-08-09 04:03:27 UTC",
-    "filesChanged": 2,
-    "driftAfter": 4,
-    "entropyAfter": 4.2379,
-    "changes": [
-      {
-        "path": "apps/orders/selectors.py",
-        "from": 11,
-        "to": 12,
-        "fromLabel": "orbit",
-        "toLabel": "sync",
-        "score": 4.488876976331214
-      },
-      {
-        "path": "apps/support/views.py",
-        "from": 12,
-        "to": 13,
-        "fromLabel": "sync",
-        "toLabel": "weave",
-        "score": 4.673876287054037
-      }
-    ]
-  },
-  {
     "timestamp": "2026-08-09 07:02:54 UTC",
     "filesChanged": 1,
     "driftAfter": 4,
@@ -8324,6 +8300,30 @@
         "fromLabel": "sync",
         "toLabel": "orbit",
         "score": 4.632800393063193
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23 08:59:55 UTC",
+    "filesChanged": 2,
+    "driftAfter": 3,
+    "entropyAfter": 4.2832,
+    "changes": [
+      {
+        "path": "apps/analytics/tasks.py",
+        "from": 14,
+        "to": 15,
+        "fromLabel": "drift",
+        "toLabel": "anchor",
+        "score": 4.667479878591309
+      },
+      {
+        "path": "apps/billing/validators.py",
+        "from": 5,
+        "to": 4,
+        "fromLabel": "fuse",
+        "toLabel": "prune",
+        "score": 4.639816798779425
       }
     ]
   }
