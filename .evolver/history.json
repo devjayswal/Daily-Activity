@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-08-08 22:22:57 UTC",
-    "filesChanged": 2,
-    "driftAfter": 4,
-    "entropyAfter": 4.2111,
-    "changes": [
-      {
-        "path": "apps/catalog/models.py",
-        "from": 6,
-        "to": 5,
-        "fromLabel": "trace",
-        "toLabel": "fuse",
-        "score": 4.515835677552744
-      },
-      {
-        "path": "apps/analytics/validators.py",
-        "from": 6,
-        "to": 7,
-        "fromLabel": "trace",
-        "toLabel": "tilt",
-        "score": 4.574454221248607
-      }
-    ]
-  },
-  {
     "timestamp": "2026-08-09 04:03:27 UTC",
     "filesChanged": 2,
     "driftAfter": 4,
@@ -8332,6 +8308,22 @@
         "fromLabel": "trace",
         "toLabel": "fuse",
         "score": 4.707695033258458
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-23 02:14:11 UTC",
+    "filesChanged": 1,
+    "driftAfter": 3,
+    "entropyAfter": 4.275,
+    "changes": [
+      {
+        "path": "apps/accounts/tasks.py",
+        "from": 12,
+        "to": 11,
+        "fromLabel": "sync",
+        "toLabel": "orbit",
+        "score": 4.632800393063193
       }
     ]
   }

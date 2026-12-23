@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-12-22 13:38:31 UTC
-Files changed this run: 2
+Last run: 2026-12-23 02:14:11 UTC
+Files changed this run: 1
 Skew: 3 -> 3
-Entropy: 4.275 -> 4.267
+Entropy: 4.267 -> 4.275
 
 ## State Distribution
 
@@ -14,14 +14,14 @@ Entropy: 4.275 -> 4.267
 | 2 | shape | 2 | 2 |
 | 3 | pulse | 3 | 3 |
 | 4 | prune | 2 | 2 |
-| 5 | fuse | 3 | 4 |
-| 6 | trace | 3 | 2 |
+| 5 | fuse | 4 | 4 |
+| 6 | trace | 2 | 2 |
 | 7 | tilt | 3 | 3 |
-| 8 | merge | 3 | 2 |
-| 9 | burst | 2 | 3 |
+| 8 | merge | 2 | 2 |
+| 9 | burst | 3 | 3 |
 | 10 | guard | 5 | 5 |
-| 11 | orbit | 2 | 2 |
-| 12 | sync | 4 | 4 |
+| 11 | orbit | 2 | 3 |
+| 12 | sync | 4 | 3 |
 | 13 | weave | 3 | 3 |
 | 14 | drift | 3 | 3 |
 | 15 | anchor | 2 | 2 |
@@ -34,7 +34,7 @@ Entropy: 4.275 -> 4.267
 
 | App | Dominant State | Count |
 |---|---|---:|
-| accounts | sync (12) | 2 |
+| accounts | orbit (11) | 3 |
 | analytics | pulse (3) | 2 |
 | billing | merge (8) | 2 |
 | catalog | seed (0) | 2 |
@@ -52,17 +52,17 @@ Entropy: 4.275 -> 4.267
 | models | sync (12) | 1 |
 | selectors | guard (10) | 2 |
 | services | fuse (5) | 2 |
-| tasks | sync (12) | 2 |
+| tasks | orbit (11) | 1 |
 | validators | prune (4) | 2 |
 | views | draft (1) | 1 |
 
 ## This Run Changes
 
-- `apps/catalog/views.py`: 8 -> 9 (merge -> burst, score=4.644)
-- `apps/orders/services.py`: 6 -> 5 (trace -> fuse, score=4.708)
+- `apps/accounts/tasks.py`: 12 -> 11 (sync -> orbit, score=4.633)
 
 ## Recent History
 
+- 2026-12-23 02:14:11 UTC: changed=1, drift=3
 - 2026-12-22 13:38:31 UTC: changed=2, drift=3
 - 2026-12-22 09:36:09 UTC: changed=2, drift=3
 - 2026-12-22 03:09:34 UTC: changed=3, drift=2
@@ -72,4 +72,3 @@ Entropy: 4.275 -> 4.267
 - 2026-12-20 11:52:53 UTC: changed=3, drift=3
 - 2026-12-20 08:46:23 UTC: changed=2, drift=2
 - 2026-12-19 11:54:46 UTC: changed=2, drift=2
-- 2026-12-19 08:44:02 UTC: changed=1, drift=2
