@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-08-11 04:06:14 UTC",
-    "filesChanged": 2,
-    "driftAfter": 5,
-    "entropyAfter": 4.2209,
-    "changes": [
-      {
-        "path": "apps/catalog/validators.py",
-        "from": 8,
-        "to": 7,
-        "fromLabel": "merge",
-        "toLabel": "tilt",
-        "score": 4.6149290358652575
-      },
-      {
-        "path": "apps/billing/services.py",
-        "from": 8,
-        "to": 7,
-        "fromLabel": "merge",
-        "toLabel": "tilt",
-        "score": 2.420854465121243
-      }
-    ]
-  },
-  {
     "timestamp": "2026-08-11 07:14:58 UTC",
     "filesChanged": 1,
     "driftAfter": 5,
@@ -8356,6 +8332,38 @@
         "fromLabel": "sync",
         "toLabel": "weave",
         "score": 4.7314989889529695
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-24 19:42:44 UTC",
+    "filesChanged": 3,
+    "driftAfter": 2,
+    "entropyAfter": 4.2892,
+    "changes": [
+      {
+        "path": "apps/orders/validators.py",
+        "from": 4,
+        "to": 5,
+        "fromLabel": "prune",
+        "toLabel": "fuse",
+        "score": 4.612675842628226
+      },
+      {
+        "path": "apps/inventory/views.py",
+        "from": 13,
+        "to": 12,
+        "fromLabel": "weave",
+        "toLabel": "sync",
+        "score": 4.542432372976891
+      },
+      {
+        "path": "apps/notifications/models.py",
+        "from": 16,
+        "to": 17,
+        "fromLabel": "glide",
+        "toLabel": "spark",
+        "score": 4.663457172793087
       }
     ]
   }
