@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-08-13 15:02:26 UTC",
-    "filesChanged": 1,
-    "driftAfter": 4,
-    "entropyAfter": 4.2339,
-    "changes": [
-      {
-        "path": "apps/support/tasks.py",
-        "from": 3,
-        "to": 4,
-        "fromLabel": "pulse",
-        "toLabel": "prune",
-        "score": 4.717748545096717
-      }
-    ]
-  },
-  {
     "timestamp": "2026-08-14 07:40:44 UTC",
     "filesChanged": 2,
     "driftAfter": 4,
@@ -8396,6 +8380,22 @@
         "fromLabel": "weave",
         "toLabel": "drift",
         "score": -0.4692173776290676
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-28 01:56:15 UTC",
+    "filesChanged": 1,
+    "driftAfter": 2,
+    "entropyAfter": 4.2811,
+    "changes": [
+      {
+        "path": "apps/accounts/services.py",
+        "from": 14,
+        "to": 13,
+        "fromLabel": "drift",
+        "toLabel": "weave",
+        "score": 6.691090029309648
       }
     ]
   }
