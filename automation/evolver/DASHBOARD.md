@@ -1,7 +1,7 @@
 # Evolver Dashboard
 
-Last run: 2026-12-28 23:46:11 UTC
-Files changed this run: 3
+Last run: 2026-12-29 04:21:42 UTC
+Files changed this run: 1
 Skew: 2 -> 2
 Entropy: 4.281 -> 4.281
 
@@ -12,20 +12,20 @@ Entropy: 4.281 -> 4.281
 | 0 | seed | 4 | 4 |
 | 1 | draft | 3 | 3 |
 | 2 | shape | 3 | 3 |
-| 3 | pulse | 2 | 3 |
+| 3 | pulse | 3 | 3 |
 | 4 | prune | 2 | 2 |
-| 5 | fuse | 4 | 3 |
+| 5 | fuse | 3 | 3 |
 | 6 | trace | 2 | 2 |
 | 7 | tilt | 3 | 3 |
-| 8 | merge | 3 | 4 |
-| 9 | burst | 3 | 2 |
+| 8 | merge | 4 | 4 |
+| 9 | burst | 2 | 2 |
 | 10 | guard | 4 | 4 |
 | 11 | orbit | 3 | 3 |
 | 12 | sync | 3 | 3 |
 | 13 | weave | 2 | 2 |
 | 14 | drift | 3 | 3 |
-| 15 | anchor | 4 | 4 |
-| 16 | glide | 3 | 3 |
+| 15 | anchor | 4 | 3 |
+| 16 | glide | 3 | 4 |
 | 17 | spark | 2 | 2 |
 | 18 | lattice | 4 | 4 |
 | 19 | zenith | 3 | 3 |
@@ -38,7 +38,7 @@ Entropy: 4.281 -> 4.281
 | analytics | guard (10) | 2 |
 | billing | merge (8) | 2 |
 | catalog | seed (0) | 2 |
-| inventory | sync (12) | 2 |
+| inventory | glide (16) | 2 |
 | notifications | seed (0) | 2 |
 | orders | fuse (5) | 2 |
 | payments | zenith (19) | 2 |
@@ -58,12 +58,11 @@ Entropy: 4.281 -> 4.281
 
 ## This Run Changes
 
-- `apps/reporting/tasks.py`: 5 -> 4 (fuse -> prune, score=4.511)
-- `apps/reporting/validators.py`: 4 -> 3 (prune -> pulse, score=4.631)
-- `apps/catalog/selectors.py`: 9 -> 8 (burst -> merge, score=4.471)
+- `apps/inventory/selectors.py`: 15 -> 16 (anchor -> glide, score=4.678)
 
 ## Recent History
 
+- 2026-12-29 04:21:42 UTC: changed=1, drift=2
 - 2026-12-28 23:46:11 UTC: changed=3, drift=2
 - 2026-12-28 01:56:15 UTC: changed=1, drift=2
 - 2026-12-27 09:36:59 UTC: changed=3, drift=3
@@ -73,4 +72,3 @@ Entropy: 4.281 -> 4.281
 - 2026-12-24 19:42:44 UTC: changed=3, drift=2
 - 2026-12-24 13:41:54 UTC: changed=3, drift=2
 - 2026-12-24 09:27:48 UTC: changed=1, drift=2
-- 2026-12-24 02:22:16 UTC: changed=3, drift=2
