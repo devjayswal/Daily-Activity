@@ -1,18 +1,18 @@
 # Evolver Dashboard
 
-Last run: 2026-12-29 09:59:45 UTC
-Files changed this run: 2
-Skew: 2 -> 2
-Entropy: 4.281 -> 4.289
+Last run: 2026-12-29 14:43:45 UTC
+Files changed this run: 3
+Skew: 2 -> 3
+Entropy: 4.289 -> 4.267
 
 ## State Distribution
 
 | State | Label | Before | After |
 |---|---|---:|---:|
-| 0 | seed | 4 | 4 |
+| 0 | seed | 4 | 5 |
 | 1 | draft | 3 | 3 |
-| 2 | shape | 3 | 3 |
-| 3 | pulse | 3 | 3 |
+| 2 | shape | 3 | 2 |
+| 3 | pulse | 3 | 4 |
 | 4 | prune | 2 | 2 |
 | 5 | fuse | 3 | 3 |
 | 6 | trace | 2 | 2 |
@@ -24,11 +24,11 @@ Entropy: 4.281 -> 4.289
 | 12 | sync | 3 | 3 |
 | 13 | weave | 2 | 2 |
 | 14 | drift | 3 | 3 |
-| 15 | anchor | 3 | 3 |
-| 16 | glide | 4 | 3 |
-| 17 | spark | 2 | 3 |
-| 18 | lattice | 4 | 3 |
-| 19 | zenith | 3 | 4 |
+| 15 | anchor | 3 | 4 |
+| 16 | glide | 3 | 2 |
+| 17 | spark | 3 | 3 |
+| 18 | lattice | 3 | 3 |
+| 19 | zenith | 4 | 3 |
 
 ## App Distribution
 
@@ -38,10 +38,10 @@ Entropy: 4.281 -> 4.289
 | analytics | guard (10) | 2 |
 | billing | merge (8) | 2 |
 | catalog | seed (0) | 2 |
-| inventory | glide (16) | 2 |
+| inventory | sync (12) | 2 |
 | notifications | seed (0) | 2 |
 | orders | fuse (5) | 2 |
-| payments | zenith (19) | 2 |
+| payments | draft (1) | 1 |
 | reporting | lattice (18) | 2 |
 | support | drift (14) | 2 |
 
@@ -53,16 +53,18 @@ Entropy: 4.281 -> 4.289
 | selectors | guard (10) | 2 |
 | services | merge (8) | 2 |
 | tasks | orbit (11) | 2 |
-| validators | pulse (3) | 2 |
-| views | shape (2) | 2 |
+| validators | seed (0) | 2 |
+| views | tilt (7) | 2 |
 
 ## This Run Changes
 
-- `apps/payments/views.py`: 16 -> 17 (glide -> spark, score=4.599)
-- `apps/orders/views.py`: 18 -> 19 (lattice -> zenith, score=4.341)
+- `apps/payments/validators.py`: 19 -> 0 (zenith -> seed, score=2.245)
+- `apps/inventory/tasks.py`: 16 -> 15 (glide -> anchor, score=4.528)
+- `apps/reporting/views.py`: 2 -> 3 (shape -> pulse, score=4.353)
 
 ## Recent History
 
+- 2026-12-29 14:43:45 UTC: changed=3, drift=3
 - 2026-12-29 09:59:45 UTC: changed=2, drift=2
 - 2026-12-29 04:21:42 UTC: changed=1, drift=2
 - 2026-12-28 23:46:11 UTC: changed=3, drift=2
@@ -72,4 +74,3 @@ Entropy: 4.281 -> 4.289
 - 2026-12-25 09:24:48 UTC: changed=1, drift=2
 - 2026-12-25 02:02:35 UTC: changed=2, drift=2
 - 2026-12-24 19:42:44 UTC: changed=3, drift=2
-- 2026-12-24 13:41:54 UTC: changed=3, drift=2
