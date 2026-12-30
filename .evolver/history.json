@@ -1,29 +1,5 @@
 [
   {
-    "timestamp": "2026-08-16 03:32:12 UTC",
-    "filesChanged": 2,
-    "driftAfter": 5,
-    "entropyAfter": 4.21,
-    "changes": [
-      {
-        "path": "apps/accounts/selectors.py",
-        "from": 10,
-        "to": 9,
-        "fromLabel": "guard",
-        "toLabel": "burst",
-        "score": 2.3255948818584637
-      },
-      {
-        "path": "apps/notifications/selectors.py",
-        "from": 0,
-        "to": 19,
-        "fromLabel": "seed",
-        "toLabel": "zenith",
-        "score": 4.851374659929353
-      }
-    ]
-  },
-  {
     "timestamp": "2026-08-16 06:57:14 UTC",
     "filesChanged": 2,
     "driftAfter": 5,
@@ -8412,6 +8388,30 @@
         "fromLabel": "merge",
         "toLabel": "burst",
         "score": 4.788620605298141
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-30 10:02:30 UTC",
+    "filesChanged": 2,
+    "driftAfter": 2,
+    "entropyAfter": 4.2811,
+    "changes": [
+      {
+        "path": "apps/notifications/tasks.py",
+        "from": 0,
+        "to": 1,
+        "fromLabel": "seed",
+        "toLabel": "draft",
+        "score": 6.646744953398325
+      },
+      {
+        "path": "apps/analytics/services.py",
+        "from": 10,
+        "to": 11,
+        "fromLabel": "guard",
+        "toLabel": "orbit",
+        "score": 4.6461350528890515
       }
     ]
   }
