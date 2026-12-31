@@ -1,21 +1,5 @@
 [
   {
-    "timestamp": "2026-08-17 03:39:58 UTC",
-    "filesChanged": 1,
-    "driftAfter": 5,
-    "entropyAfter": 4.2226,
-    "changes": [
-      {
-        "path": "apps/orders/validators.py",
-        "from": 5,
-        "to": 6,
-        "fromLabel": "fuse",
-        "toLabel": "trace",
-        "score": 4.527778426519767
-      }
-    ]
-  },
-  {
     "timestamp": "2026-08-17 07:10:11 UTC",
     "filesChanged": 1,
     "driftAfter": 5,
@@ -8404,6 +8388,30 @@
         "fromLabel": "zenith",
         "toLabel": "lattice",
         "score": 4.3835538731021995
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-31 09:53:44 UTC",
+    "filesChanged": 2,
+    "driftAfter": 2,
+    "entropyAfter": 4.2892,
+    "changes": [
+      {
+        "path": "apps/support/models.py",
+        "from": 15,
+        "to": 16,
+        "fromLabel": "anchor",
+        "toLabel": "glide",
+        "score": 4.623558589249684
+      },
+      {
+        "path": "apps/reporting/services.py",
+        "from": 18,
+        "to": 19,
+        "fromLabel": "lattice",
+        "toLabel": "zenith",
+        "score": 4.502576705040571
       }
     ]
   }
