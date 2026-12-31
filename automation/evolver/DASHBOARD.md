@@ -1,9 +1,9 @@
 # Evolver Dashboard
 
-Last run: 2026-12-31 09:53:44 UTC
-Files changed this run: 2
+Last run: 2026-12-31 14:15:53 UTC
+Files changed this run: 1
 Skew: 2 -> 2
-Entropy: 4.273 -> 4.289
+Entropy: 4.289 -> 4.289
 
 ## State Distribution
 
@@ -21,14 +21,14 @@ Entropy: 4.273 -> 4.289
 | 9 | burst | 3 | 3 |
 | 10 | guard | 3 | 3 |
 | 11 | orbit | 4 | 4 |
-| 12 | sync | 3 | 3 |
-| 13 | weave | 2 | 2 |
+| 12 | sync | 3 | 2 |
+| 13 | weave | 2 | 3 |
 | 14 | drift | 3 | 3 |
-| 15 | anchor | 4 | 3 |
-| 16 | glide | 2 | 3 |
+| 15 | anchor | 3 | 3 |
+| 16 | glide | 3 | 3 |
 | 17 | spark | 3 | 3 |
-| 18 | lattice | 4 | 3 |
-| 19 | zenith | 2 | 3 |
+| 18 | lattice | 3 | 3 |
+| 19 | zenith | 3 | 3 |
 
 ## App Distribution
 
@@ -38,7 +38,7 @@ Entropy: 4.273 -> 4.289
 | analytics | lattice (18) | 1 |
 | billing | drift (14) | 1 |
 | catalog | seed (0) | 2 |
-| inventory | sync (12) | 2 |
+| inventory | lattice (18) | 1 |
 | notifications | spark (17) | 1 |
 | orders | fuse (5) | 2 |
 | payments | draft (1) | 1 |
@@ -58,11 +58,11 @@ Entropy: 4.273 -> 4.289
 
 ## This Run Changes
 
-- `apps/support/models.py`: 15 -> 16 (anchor -> glide, score=4.624)
-- `apps/reporting/services.py`: 18 -> 19 (lattice -> zenith, score=4.503)
+- `apps/inventory/validators.py`: 12 -> 13 (sync -> weave, score=4.535)
 
 ## Recent History
 
+- 2026-12-31 14:15:53 UTC: changed=1, drift=2
 - 2026-12-31 09:53:44 UTC: changed=2, drift=2
 - 2026-12-31 02:08:03 UTC: changed=1, drift=2
 - 2026-12-30 10:02:30 UTC: changed=2, drift=2
@@ -72,4 +72,3 @@ Entropy: 4.273 -> 4.289
 - 2026-12-29 04:21:42 UTC: changed=1, drift=2
 - 2026-12-28 23:46:11 UTC: changed=3, drift=2
 - 2026-12-28 01:56:15 UTC: changed=1, drift=2
-- 2026-12-27 09:36:59 UTC: changed=3, drift=3
