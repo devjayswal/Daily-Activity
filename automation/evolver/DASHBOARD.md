@@ -1,26 +1,26 @@
 # Evolver Dashboard
 
-Last run: 2027-01-01 10:20:19 UTC
+Last run: 2027-01-01 21:19:52 UTC
 Files changed this run: 3
-Skew: 2 -> 3
-Entropy: 4.289 -> 4.291
+Skew: 3 -> 2
+Entropy: 4.291 -> 4.297
 
 ## State Distribution
 
 | State | Label | Before | After |
 |---|---|---:|---:|
 | 0 | seed | 4 | 4 |
-| 1 | draft | 4 | 3 |
-| 2 | shape | 2 | 3 |
-| 3 | pulse | 4 | 3 |
-| 4 | prune | 2 | 3 |
+| 1 | draft | 3 | 3 |
+| 2 | shape | 3 | 2 |
+| 3 | pulse | 3 | 4 |
+| 4 | prune | 3 | 3 |
 | 5 | fuse | 3 | 3 |
-| 6 | trace | 2 | 2 |
-| 7 | tilt | 3 | 3 |
+| 6 | trace | 2 | 3 |
+| 7 | tilt | 3 | 2 |
 | 8 | merge | 3 | 3 |
 | 9 | burst | 3 | 3 |
-| 10 | guard | 3 | 2 |
-| 11 | orbit | 4 | 5 |
+| 10 | guard | 2 | 3 |
+| 11 | orbit | 5 | 4 |
 | 12 | sync | 2 | 2 |
 | 13 | weave | 3 | 3 |
 | 14 | drift | 3 | 3 |
@@ -53,17 +53,18 @@ Entropy: 4.289 -> 4.291
 | selectors | guard (10) | 2 |
 | services | merge (8) | 2 |
 | tasks | orbit (11) | 2 |
-| validators | orbit (11) | 2 |
+| validators | seed (0) | 2 |
 | views | tilt (7) | 2 |
 
 ## This Run Changes
 
-- `apps/analytics/selectors.py`: 3 -> 4 (pulse -> prune, score=4.721)
-- `apps/analytics/validators.py`: 10 -> 11 (guard -> orbit, score=2.212)
-- `apps/payments/models.py`: 1 -> 2 (draft -> shape, score=4.563)
+- `apps/accounts/validators.py`: 11 -> 10 (orbit -> guard, score=6.729)
+- `apps/catalog/tasks.py`: 2 -> 3 (shape -> pulse, score=3.236)
+- `apps/orders/selectors.py`: 7 -> 6 (tilt -> trace, score=4.721)
 
 ## Recent History
 
+- 2027-01-01 21:19:52 UTC: changed=3, drift=2
 - 2027-01-01 10:20:19 UTC: changed=3, drift=3
 - 2026-12-31 14:15:53 UTC: changed=1, drift=2
 - 2026-12-31 09:53:44 UTC: changed=2, drift=2
@@ -73,4 +74,3 @@ Entropy: 4.289 -> 4.291
 - 2026-12-29 14:43:45 UTC: changed=3, drift=3
 - 2026-12-29 09:59:45 UTC: changed=2, drift=2
 - 2026-12-29 04:21:42 UTC: changed=1, drift=2
-- 2026-12-28 23:46:11 UTC: changed=3, drift=2

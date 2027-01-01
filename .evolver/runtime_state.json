@@ -1,8 +1,8 @@
 {
-  "tick": 759,
+  "tick": 760,
   "fileTouches": {
     "apps/accounts/views.py": 731,
-    "apps/orders/selectors.py": 729,
+    "apps/orders/selectors.py": 760,
     "apps/orders/models.py": 740,
     "apps/accounts/tasks.py": 738,
     "apps/support/models.py": 757,
@@ -31,7 +31,7 @@
     "apps/catalog/services.py": 747,
     "apps/billing/views.py": 747,
     "apps/accounts/services.py": 749,
-    "apps/catalog/tasks.py": 729,
+    "apps/catalog/tasks.py": 760,
     "apps/reporting/validators.py": 750,
     "apps/payments/views.py": 752,
     "apps/inventory/tasks.py": 753,
@@ -46,7 +46,7 @@
     "apps/catalog/views.py": 737,
     "apps/support/tasks.py": 743,
     "apps/billing/models.py": 743,
-    "apps/accounts/validators.py": 731,
+    "apps/accounts/validators.py": 760,
     "apps/orders/services.py": 737,
     "apps/orders/validators.py": 744,
     "apps/payments/tasks.py": 740,
